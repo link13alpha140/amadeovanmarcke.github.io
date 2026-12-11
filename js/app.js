@@ -1,5 +1,5 @@
 /* ============================================================================
- * PORTFOLIO MDT TERMINAL — ENGINE (Vanilla JS ES6, 100% offline compatible)
+ * PORTFOLIO BTS SIO SLAM — MOTEUR D'INTERFACE (Vanilla JS ES6)
  * ============================================================================ */
 
 (function () {
@@ -18,14 +18,13 @@
   const toastEl = document.getElementById("toast");
   let toastTimer = null;
 
-  /* ---- Inline SVG Icon Registry ---- */
   const ICONS = {
-    folder: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>`,
-    shield: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>`,
-    cpu: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>`,
+    code: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`,
+    check: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>`,
+    terminal: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>`,
     briefcase: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>`,
     globe: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`,
-    award: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>`,
+    git: `<svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>`,
     external: `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`,
     search: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`,
     copy: `<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
@@ -46,13 +45,13 @@
     toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
   }
 
-  /* ---- View 1: TABLEAU DE BORD (1:1 MDT layout) ---- */
+  /* ---- Vue 1 : VUE D'ENSEMBLE ---- */
   function renderDashboard() {
     const kpiHtml = DATA.kpis
       .map(
         (k) => `
       <button class="kpi-card" data-accent="${esc(k.accent)}" data-goto="${esc(k.targetTab)}">
-        ${ICONS[k.icon] || ICONS.folder}
+        ${ICONS[k.icon] || ICONS.code}
         <div class="kpi-body">
           <div class="kpi-value">${esc(k.value)}</div>
           <div class="kpi-label">${esc(k.label)}</div>
@@ -71,16 +70,16 @@
       )
       .join("");
 
-    const masteryRows = DATA.domainMastery
+    const domainRows = DATA.domainCoverage
       .map(
         (m) => `
       <div class="meter-item" title="${esc(m.detail)}">
         <div class="meter-top">
           <span class="pill pill-${esc(m.tone)}">${esc(m.tag)}</span>
-          <span class="meter-val">${esc(m.score)}</span>
+          <span class="meter-val">${esc(m.metric)}</span>
         </div>
         <div class="meter-track">
-          <div class="meter-fill ${esc(m.tone)}" style="width:${m.pct}%"></div>
+          <div class="meter-fill ${esc(m.tone)}" style="width:${m.barWidth}%"></div>
         </div>
         <div class="meter-sub">${esc(m.detail)}</div>
       </div>`
@@ -130,33 +129,31 @@
 
     return `
       <div style="display:flex;flex-direction:column;gap:12px;">
-        <!-- 6 KPI Cards -->
         <section class="kpi-grid" aria-label="Indicateurs clés">${kpiHtml}</section>
 
-        <!-- 3-Column Analytics Bento -->
         <section class="bento-3">
           <div class="panel">
             <div class="panel-header">
-              <div class="panel-title">PROFIL &amp; OPÉRATIONNEL</div>
+              <div class="panel-title">ENVIRONNEMENT &amp; PROFIL</div>
               <button class="panel-action" data-goto="contact">Voir CV →</button>
             </div>
             <div class="kv-list">${summaryRows}</div>
             <div class="panel-footnote">
-              Ancien Gendarme Adjoint Volontaire (Paris-Balard) : rigueur opérationnelle, travail d'équipe et respect strict des protocoles.
+              Parcours passé par un Bac Pro SN RISC et 18 mois de service à Paris-Balard (Gendarmerie de l'Air) avant la spécialisation en développement SLAM.
             </div>
           </div>
 
           <div class="panel">
             <div class="panel-header">
-              <div class="panel-title">MAÎTRISE PAR DOMAINE</div>
-              <button class="panel-action" data-goto="competences">Détails →</button>
+              <div class="panel-title">DOMAINES PRATIQUÉS</div>
+              <button class="panel-action" data-goto="competences">Stack complète →</button>
             </div>
-            <div class="meter-list">${masteryRows}</div>
+            <div class="meter-list">${domainRows}</div>
           </div>
 
           <div class="panel">
             <div class="panel-header">
-              <div class="panel-title">PRÉPARATION E5 / E6</div>
+              <div class="panel-title">SUIVI ÉPREUVES E5 / E6</div>
               <button class="panel-action" data-goto="competences">Matrice E5 →</button>
             </div>
             <div class="kv-list">${examRows}</div>
@@ -164,11 +161,10 @@
           </div>
         </section>
 
-        <!-- Bottom 2-Column Feed + Stack Bars -->
         <section class="bento-2-asym">
           <div class="panel">
             <div class="panel-header">
-              <div class="panel-title">DERNIERS PROJETS // DOSSIERS</div>
+              <div class="panel-title">RÉALISATIONS &amp; DÉPÔTS</div>
               <button class="panel-action" data-goto="projets">Tous les projets (${DATA.projects.length}) →</button>
             </div>
             <div class="feed-list">${feedRows}</div>
@@ -176,11 +172,11 @@
 
           <div class="panel">
             <div class="panel-header">
-              <div class="panel-title">STACK TECHNIQUE — PAR UTILISATION</div>
+              <div class="panel-title">TECHNOLOGIES UTILISÉES</div>
             </div>
             <div class="meter-list">${techBars}</div>
             <div class="panel-footnote amber">
-              Basé sur ${DATA.projects.length} projets documentés (AP BTS SIO SLAM, stages DSI/SSIC et projets personnels). Cliquez sur un dossier à gauche pour l'ouvrir.
+              Comptage réel sur les ${DATA.projects.length} projets présentés. Cliquez sur une ligne à gauche pour ouvrir la fiche et voir un extrait de code.
             </div>
           </div>
         </section>
@@ -188,9 +184,9 @@
     `;
   }
 
-  /* ---- View 2: PROJETS ---- */
+  /* ---- Vue 2 : PROJETS & AP ---- */
   function renderProjects() {
-    const categories = ["TOUS", "BTS / E6", "BTS / E5", "IA & FULL-STACK", "WEB", "MOBILE", "DESKTOP", "STAGE"];
+    const categories = ["TOUS", "BTS / E6", "BTS / E5", "WEB", "MOBILE", "DESKTOP", "IA & BACKEND", "STAGE"];
 
     const filtered = DATA.projects.filter((p) => {
       const matchCat = projectFilter === "TOUS" || p.category === projectFilter;
@@ -227,6 +223,7 @@
               <span class="feed-id">${esc(p.id)}</span>
               <span class="pill pill-${esc(p.badgeTone)}">${esc(p.badgeText)}</span>
               <span class="pill pill-slate">${esc(p.status)}</span>
+              ${p.codeSnippet ? `<span class="pill pill-emerald">CODE</span>` : ""}
             </div>
             <span class="feed-date">${esc(p.date)}</span>
           </div>
@@ -240,10 +237,10 @@
           </div>
           <div class="project-card-footer">
             <div class="e5-mini-badges">
-              <span style="font-family:var(--font-mono);font-size:9.5px;color:var(--text-muted);margin-right:2px;">BLOCS E5:</span>
+              <span style="font-family:var(--font-mono);font-size:9.5px;color:var(--text-muted);margin-right:2px;">E5:</span>
               ${p.e5Blocks.map((b) => `<span class="e5-mini">${esc(b)}</span>`).join("")}
             </div>
-            <span class="open-cta">Ouvrir dossier →</span>
+            <span class="open-cta">Voir la fiche →</span>
           </div>
         </button>`
             )
@@ -256,7 +253,7 @@
             <div class="filter-pills">${filterHtml}</div>
             <div class="search-box">
               ${ICONS.search}
-              <input type="search" id="project-search-input" placeholder="Rechercher techno, projet..." value="${esc(projectSearch)}">
+              <input type="search" id="project-search-input" placeholder="Filtrer par techno, nom..." value="${esc(projectSearch)}">
             </div>
           </div>
         </div>
@@ -265,27 +262,29 @@
     `;
   }
 
-  /* ---- View 3: COMPÉTENCES E5 / E6 ---- */
+  /* ---- Vue 3 : COMPÉTENCES E5 / E6 ---- */
   function renderCompetences() {
     const e5Html = DATA.e5Competencies
-      .map(
-        (c) => `
+      .map((c) => {
+        const count = c.projects.length;
+        const barPct = Math.min(100, Math.round((count / DATA.projects.length) * 100));
+        return `
       <article class="e5-card">
         <div class="e5-card-head">
           <div class="e5-code-title">
             <span class="pill pill-emerald">${esc(c.code)}</span>
             <h3 class="e5-title">${esc(c.title)}</h3>
           </div>
-          <span class="meter-val emerald">${c.pct}%</span>
+          <span class="meter-val emerald">${count} ${count > 1 ? "réalisations" : "réalisation"}</span>
         </div>
         <div class="meter-track">
-          <div class="meter-fill emerald" style="width:${c.pct}%"></div>
+          <div class="meter-fill emerald" style="width:${barPct}%"></div>
         </div>
         <ul class="e5-list">
           ${c.items.map((item) => `<li>${esc(item)}</li>`).join("")}
         </ul>
         <div class="e5-projects-bar">
-          <span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">JUSTIFIÉ PAR :</span>
+          <span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">PROJETS LIÉS :</span>
           ${c.projects
             .map((pid) => {
               const prj = DATA.projects.find((x) => x.id === pid);
@@ -294,8 +293,8 @@
             })
             .join("")}
         </div>
-      </article>`
-      )
+      </article>`;
+      })
       .join("");
 
     const practicesHtml = DATA.goodPractices
@@ -327,10 +326,10 @@
         <div class="panel">
           <div class="panel-header">
             <div class="panel-title">TABLEAU DE SYNTHÈSE — 6 BLOCS DE COMPÉTENCES E5 (BTS SIO SLAM)</div>
-            <span class="pill pill-emerald">6 / 6 BLOCS VALIDÉS</span>
+            <span class="pill pill-emerald">6 / 6 BLOCS COUVERTS</span>
           </div>
           <p style="font-size:12.5px;color:var(--text-secondary);">
-            Chaque bloc du référentiel officiel est directement relié aux projets et réalisations correspondants. Cliquez sur un badge projet (<span style="color:var(--cyan);font-family:var(--font-mono);">PRJ-00X</span>) pour afficher immédiatement sa fiche technique pendant l'oral.
+            Correspondance directe entre les blocs du référentiel BTS SIO et les projets réalisés. Cliquez sur un identifiant (<span style="color:var(--cyan);font-family:var(--font-mono);">AP-01</span>, <span style="color:var(--cyan);font-family:var(--font-mono);">DEV-02</span>…) pour ouvrir la fiche et son extrait de code.
           </p>
         </div>
 
@@ -338,7 +337,7 @@
 
         <section class="panel">
           <div class="panel-header">
-            <div class="panel-title">BONNES PRATIQUES DÉVELOPPEUR (ATTENDUES À L'ÉPREUVE E5)</div>
+            <div class="panel-title">BONNES PRATIQUES APPLIQUÉES</div>
           </div>
           <div class="practices-grid">${practicesHtml}</div>
         </section>
@@ -348,7 +347,7 @@
     `;
   }
 
-  /* ---- View 4: PARCOURS & STAGES ---- */
+  /* ---- Vue 4 : PARCOURS & STAGES ---- */
   function renderParcours() {
     const expHtml = DATA.experiences
       .map(
@@ -389,7 +388,7 @@
       <div style="display:flex;flex-direction:column;gap:14px;">
         <section class="panel">
           <div class="panel-header">
-            <div class="panel-title">FORMATION ACADÉMIQUE</div>
+            <div class="panel-title">FORMATION</div>
           </div>
           <div class="bento-2">${eduHtml}</div>
         </section>
@@ -405,7 +404,7 @@
     `;
   }
 
-  /* ---- View 5: VEILLE TECHNOLOGIQUE ---- */
+  /* ---- Vue 5 : VEILLE TECHNOLOGIQUE ---- */
   function renderVeille() {
     const v = DATA.veille;
     const tags = ["TOUS", ...new Set(v.entries.map((e) => e.tag))];
@@ -439,7 +438,7 @@
         <h3 class="veille-entry-title">${esc(entry.title)}</h3>
         <p style="font-size:12.6px;color:var(--text-secondary);line-height:1.55;">${esc(entry.summary)}</p>
         <div class="veille-impact">
-          <strong style="color:var(--emerald);font-family:var(--font-mono);font-size:10.5px;letter-spacing:0.06em;">APPLICATION CONCRÈTE :</strong>
+          <strong style="color:var(--emerald);font-family:var(--font-mono);font-size:10.5px;letter-spacing:0.05em;">CE QUE J'EN RETIENS :</strong>
           ${esc(entry.impact)}
         </div>
       </article>`
@@ -449,7 +448,7 @@
     return `
       <div style="display:flex;flex-direction:column;gap:14px;">
         <section class="veille-banner">
-          <span class="pill pill-emerald">SUJET DE VEILLE TECHNOLOGIQUE — ÉPREUVE E5</span>
+          <span class="pill pill-emerald">SUJET DE VEILLE — ÉPREUVE E5</span>
           <h2 class="veille-topic">${esc(v.topic)}</h2>
           <p class="veille-prob"><strong style="color:var(--text-primary);">Problématique :</strong> ${esc(v.problematic)}</p>
           <p style="font-size:12px;color:var(--text-muted);margin-top:8px;">${esc(v.whyThisTopic)}</p>
@@ -457,14 +456,14 @@
 
         <section class="panel">
           <div class="panel-header">
-            <div class="panel-title">ORGANISATION &amp; OUTILS DE VEILLE</div>
+            <div class="panel-title">OUTILS &amp; MÉTHODE DE VEILLE</div>
           </div>
           <div class="practices-grid" style="grid-template-columns:repeat(4,minmax(0,1fr));">${methodHtml}</div>
         </section>
 
         <section class="panel">
           <div class="panel-header">
-            <div class="panel-title">DOSSIERS &amp; ARTICLES DE VEILLE (${filtered.length})</div>
+            <div class="panel-title">FICHES DE VEILLE (${filtered.length})</div>
             <div class="filter-pills">
               ${tags
                 .map(
@@ -482,21 +481,16 @@
     `;
   }
 
-  /* ---- View 6: CV & CONTACT ---- */
+  /* ---- Vue 6 : CV & CONTACT ---- */
   function renderContact() {
     const p = DATA.profile;
 
     const langHtml = p.languages
       .map(
         (l) => `
-      <div class="meter-item">
-        <div class="meter-top">
-          <span class="meter-name" style="color:var(--text-primary);font-weight:600;">${esc(l.name)}</span>
-          <span class="meter-val emerald">${esc(l.level)}</span>
-        </div>
-        <div class="meter-track">
-          <div class="meter-fill emerald" style="width:${l.pct}%"></div>
-        </div>
+      <div class="kv-row">
+        <span class="kv-label" style="color:var(--text-primary);font-weight:600;">${esc(l.name)}</span>
+        <span class="kv-val emerald">${esc(l.level)}</span>
       </div>`
       )
       .join("");
@@ -506,8 +500,8 @@
         <section class="bento-2">
           <div class="panel" style="gap:14px;">
             <div class="panel-header" style="margin-bottom:0;">
-              <div class="panel-title">IDENTITÉ &amp; PROFIL</div>
-              <span class="pill pill-emerald">DISPONIBLE JANV. 2027</span>
+              <div class="panel-title">PRÉSENTATION</div>
+              <span class="pill pill-emerald">STAGE JANV. 2027</span>
             </div>
             <div class="profile-hero">
               <img class="profile-photo" src="${esc(p.photoUrl)}" alt="Photo de ${esc(p.shortName)}">
@@ -524,13 +518,13 @@
 
           <div class="panel" style="gap:14px;">
             <div class="panel-header" style="margin-bottom:0;">
-              <div class="panel-title">COORDONNÉES &amp; TÉLÉCHARGEMENTS</div>
+              <div class="panel-title">CONTACT &amp; DOCUMENTS</div>
             </div>
 
             <div class="contact-grid">
               <div class="contact-tile">
                 <div>
-                  <div class="contact-tile-label">EMAIL DIRECT</div>
+                  <div class="contact-tile-label">EMAIL</div>
                   <div class="contact-tile-val">${esc(p.email)}</div>
                 </div>
                 <button class="btn-icon" id="copy-email-btn" title="Copier l'email" aria-label="Copier l'email">
@@ -552,8 +546,8 @@
 
               <div class="contact-tile">
                 <div>
-                  <div class="contact-tile-label">DISPONIBILITÉ STAGE</div>
-                  <div class="contact-tile-val" style="color:var(--emerald);">18 janvier 2027</div>
+                  <div class="contact-tile-label">STAGE RECHERCHÉ</div>
+                  <div class="contact-tile-val" style="color:var(--emerald);">À partir du 18 janv. 2027</div>
                 </div>
               </div>
 
@@ -565,14 +559,14 @@
               </div>
             </div>
 
-            <div class="meter-list">${langHtml}</div>
+            <div class="kv-list">${langHtml}</div>
 
             <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
               <a class="btn-primary" href="${esc(p.cvPhotoUrl)}" download>
-                Télécharger CV PDF (Photo)
+                Télécharger CV (Photo)
               </a>
               <a class="btn-outline" href="${esc(p.cvAtsUrl)}" download>
-                Télécharger CV PDF (Format ATS)
+                Télécharger CV (ATS)
               </a>
               <a class="btn-outline" href="mailto:${esc(p.email)}?subject=Contact%20Portfolio%20BTS%20SIO%20SLAM">
                 Envoyer un e-mail
@@ -583,7 +577,7 @@
 
         <section class="panel">
           <div class="panel-header">
-            <div class="panel-title">CURRICULUM VITAE — SYNTHÈSE &amp; APERÇU PDF</div>
+            <div class="panel-title">CURRICULUM VITAE — SYNTHÈSE &amp; PDF</div>
             <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
               <button class="panel-action" id="toggle-pdf-btn">Afficher l'aperçu PDF intégré</button>
               <a class="panel-action" href="${esc(p.cvPhotoUrl)}" target="_blank" rel="noopener">Ouvrir le PDF ${ICONS.external}</a>
@@ -596,13 +590,13 @@
               <strong style="color:var(--text-primary);">Bac Pro SN RISC</strong> — Mention Très Bien, Lycée Cisson (2020–2023)</p>
             </div>
             <div class="practice-card">
-              <h4>Expériences Clés</h4>
+              <h4>Expériences principales</h4>
               <p><strong style="color:var(--text-primary);">Stagiaire DSI Innovation</strong> — Compass Group France (2026)<br>
               <strong style="color:var(--text-primary);">Gendarme Adjoint Volontaire</strong> — Ministère des Armées, Balard (2023–2025)</p>
             </div>
             <div class="practice-card">
-              <h4>Documents Officiels</h4>
-              <p>Deux versions prêtes à l'envoi : <strong style="color:var(--text-primary);">CV avec photo</strong> (entretiens / oral BTS) et <strong style="color:var(--text-primary);">CV format ATS</strong> (plateformes de recrutement).</p>
+              <h4>Versions disponibles</h4>
+              <p>Deux PDF prêts au téléchargement : <strong style="color:var(--text-primary);">CV avec photo</strong> (entretiens / oral BTS) et <strong style="color:var(--text-primary);">CV ATS</strong> (candidatures en ligne).</p>
             </div>
           </div>
           <div id="pdf-preview-wrap" style="display:none;margin-top:12px;">
@@ -618,7 +612,7 @@
     `;
   }
 
-  /* ---- Project Dossier Modal ---- */
+  /* ---- Modale fiche projet (avec difficulté résolue + extrait de code réel) ---- */
   function openProjectModal(projectId) {
     const p = DATA.projects.find((x) => x.id === projectId);
     if (!p) return;
@@ -639,9 +633,22 @@
       })
       .join("");
 
+    const codeBlockHtml = p.codeSnippet
+      ? `<div>
+           <div class="modal-section-title">Extrait de code réel</div>
+           <div class="code-window">
+             <div class="code-window-bar">
+               <span>${esc(p.codeSnippet.file)}</span>
+               <span class="code-window-lang">${esc(p.codeSnippet.lang)}</span>
+             </div>
+             <pre><code>${esc(p.codeSnippet.code)}</code></pre>
+           </div>
+         </div>`
+      : "";
+
     const linksHtml =
       p.links && p.links.length
-        ? `<div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:6px;">
+        ? `<div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:4px;">
              ${p.links
                .map(
                  (l) => `<a class="btn-primary" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ${ICONS.external}</a>`
@@ -652,27 +659,28 @@
 
     document.getElementById("modal-body").innerHTML = `
       <div>
-        <div class="modal-section-title">01 // PRÉSENTATION &amp; OBJECTIFS</div>
+        <div class="modal-section-title">Contexte &amp; besoin</div>
         <p class="modal-text">${esc(p.overview)}</p>
       </div>
       <div>
-        <div class="modal-section-title">02 // ARCHITECTURE TECHNIQUE</div>
-        <p class="modal-text">${esc(p.architecture)}</p>
-      </div>
-      <div>
-        <div class="modal-section-title">03 // RÉALISATIONS &amp; FONCTIONNALITÉS CLÉS</div>
+        <div class="modal-section-title">Ce que j'ai développé</div>
         <ul class="e5-list">
-          ${p.features.map((f) => `<li>${esc(f)}</li>`).join("")}
+          ${p.built.map((f) => `<li>${esc(f)}</li>`).join("")}
         </ul>
       </div>
       <div>
-        <div class="modal-section-title">04 // STACK TECHNIQUE</div>
+        <div class="modal-section-title">Difficulté rencontrée &amp; solution</div>
+        <div class="challenge-box">${esc(p.challenge)}</div>
+      </div>
+      ${codeBlockHtml}
+      <div>
+        <div class="modal-section-title">Stack technique</div>
         <div class="tag-row">
           ${p.stack.map((s) => `<span class="tech-chip">${esc(s)}</span>`).join("")}
         </div>
       </div>
       <div>
-        <div class="modal-section-title">05 // COMPÉTENCES E5 VALIDÉES</div>
+        <div class="modal-section-title">Blocs E5 couverts</div>
         <div class="tag-row">${e5Detail}</div>
       </div>
       ${linksHtml}
@@ -687,7 +695,6 @@
     document.body.style.overflow = "";
   }
 
-  /* ---- Tab Routing & Rendering ---- */
   function setTab(tabName, pushHash = true) {
     if (!TABS.includes(tabName)) tabName = "dashboard";
     currentTab = tabName;
@@ -708,7 +715,7 @@
 
   function renderCurrentView() {
     viewRoot.classList.remove("view-fade");
-    void viewRoot.offsetWidth; // trigger reflow for subtle fade
+    void viewRoot.offsetWidth;
 
     if (currentTab === "dashboard") viewRoot.innerHTML = renderDashboard();
     else if (currentTab === "projets") viewRoot.innerHTML = renderProjects();
@@ -785,7 +792,6 @@
     }
   }
 
-  /* ---- Bootstrap ---- */
   function init() {
     document.getElementById("role-pill").textContent = DATA.profile.rolePill;
     document.getElementById("role-summary").textContent = DATA.profile.roleSummary;

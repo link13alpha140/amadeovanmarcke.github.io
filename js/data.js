@@ -1,332 +1,360 @@
 /* ============================================================================
- * PORTFOLIO DATA — AMADÉO VANMARCKE (BTS SIO OPTION SLAM)
- * Modifie simplement ce fichier pour ajouter un projet, une expérience,
- * un document E5/E6 ou un nouvel article de veille technologique.
+ * DONNÉES DU PORTFOLIO — AMADÉO VANMARCKE (BTS SIO OPTION SLAM)
+ * Fichier unique à éditer pour ajouter un projet, un stage ou un article de veille.
  * ============================================================================ */
 
 window.PORTFOLIO_DATA = {
   profile: {
-    fullName: "AMADÉO VANMARCKE",
     shortName: "Amadéo Vanmarcke",
-    terminalTag: "PORTFOLIO SLAM",
-    subHeader: "BTS SIO 2 SLAM · LYCÉE BONAPARTE TOULON · ÉPREUVES E5 / E6",
     rolePill: "BTS SIO 2 SLAM",
     roleSummary:
-      "Développement Web, Mobile Android, Logiciel & IA Locale — Recherche de stage conventionné à partir du 18 janvier 2027.",
+      "Développement Web, Mobile Android et Logiciel — Recherche de stage à partir du 18 janvier 2027.",
     roleRightMeta: "Mobilité : Paris & Toulon / Var · Permis B",
-    statusBadge: "STAGE DISPO · JANV. 2027",
-    headline: "Développeur Web, Mobile & Logiciel — BTS SIO option SLAM",
-    bio: "Étudiant en 2e année de BTS Services Informatiques aux Organisations (option SLAM – Solutions Logicielles et Applications Métiers) au Lycée Bonaparte de Toulon. Fort d'une première expérience en DSI chez Compass Group France et d'un parcours exigeant de Gendarme Adjoint Volontaire au Ministère des Armées (Paris-Balard), j'allie conception logicielle orientée objet, rigueur opérationnelle et capacité d'adaptation.",
+    headline: "Étudiant en 2e année de BTS SIO option SLAM — Lycée Bonaparte, Toulon",
+    bio: "En 2e année de BTS SIO option SLAM après un Bac Pro SN RISC et un an et demi comme Gendarme Adjoint Volontaire à Paris-Balard. Je code surtout du backend (PHP MVC, Python FastAPI), des applis Android en Kotlin et des outils desktop en C#. Je cherche un stage en développement web ou logiciel à compter du 18 janvier 2027.",
     email: "amadeo.vanmarcke83@gmail.com",
-    location: "Paris 14e & Toulon (Var)",
-    mobility: "Île-de-France (Paris) & PACA (Toulon / Var) — Permis B",
-    availability: "Stage conventionné à partir du 18 janvier 2027",
     github: "https://github.com/link13alpha140",
     githubHandle: "link13alpha140",
-    portfolioUrl: "https://link13alpha140.github.io",
     cvPhotoUrl: "assets/CV_Amadeo_VANMARCKE.pdf",
     cvAtsUrl: "assets/CV_Amadeo_VANMARCKE_ATS.pdf",
     photoUrl: "assets/photoprofil.png",
     languages: [
-      { name: "Français", level: "Langue maternelle", pct: 100 },
-      {
-        name: "Anglais (B2)",
-        level: "TOEIC Bridge : 97/100 · Documentation technique fluide",
-        pct: 86,
-      },
+      { name: "Français", level: "Langue maternelle" },
+      { name: "Anglais (B2)", level: "TOEIC Bridge : 97/100 · Lecture de docs techniques" },
     ],
     interests: [
-      "Développement de jeux vidéo & prototypage",
-      "IA locale & modèles embarqués",
-      "Veille en cybersécurité applicative",
-      "Plongée sous-marine & lecture (manga / web novels)",
+      "Prototypage de jeux vidéo (Lua / Web)",
+      "IA exécutée en local (LLM / TTS)",
+      "Cybersécurité applicative",
+      "Plongée sous-marine & lecture",
     ],
   },
 
-  /* 6 cartes KPI du tableau de bord (bordure gauche colorée façon MDT) */
+  /* 6 compteurs factuels (0 pourcentage inventé) */
   kpis: [
-    {
-      value: "7",
-      label: "PROJETS DOCUMENTÉS",
-      accent: "teal",
-      icon: "folder",
-      targetTab: "projets",
-    },
-    {
-      value: "6 / 6",
-      label: "BLOCS E5 COUVERTS",
-      accent: "cyan",
-      icon: "shield",
-      targetTab: "competences",
-    },
-    {
-      value: "12+",
-      label: "TECHNOS & FRAMEWORKS",
-      accent: "amber",
-      icon: "cpu",
-      targetTab: "competences",
-    },
-    {
-      value: "5",
-      label: "EXPÉRIENCES & STAGES",
-      accent: "red",
-      icon: "briefcase",
-      targetTab: "parcours",
-    },
-    {
-      value: "97/100",
-      label: "TOEIC BRIDGE (B2)",
-      accent: "slate",
-      icon: "globe",
-      targetTab: "contact",
-    },
-    {
-      value: "2027",
-      label: "PROMO BTS SIO SLAM",
-      accent: "slate",
-      icon: "award",
-      targetTab: "parcours",
-    },
+    { value: "7", label: "PROJETS & AP", accent: "teal", icon: "code", targetTab: "projets" },
+    { value: "6 / 6", label: "BLOCS E5 COUVERTS", accent: "cyan", icon: "check", targetTab: "competences" },
+    { value: "5", label: "LANGAGES PRATIQUÉS", accent: "amber", icon: "terminal", targetTab: "competences" },
+    { value: "5", label: "EXPÉRIENCES & STAGES", accent: "red", icon: "briefcase", targetTab: "parcours" },
+    { value: "97/100", label: "TOEIC BRIDGE (B2)", accent: "slate", icon: "globe", targetTab: "contact" },
+    { value: "2027", label: "PROMO BTS SIO SLAM", accent: "slate", icon: "git", targetTab: "parcours" },
   ],
 
-  /* Carte gauche : Synthèse profil opérationnel */
+  /* Carte gauche : Environnement & Profil */
   serviceSummary: [
-    { label: "Formation actuelle", value: "BTS SIO 2 · SLAM", tone: "default" },
-    { label: "Établissement", value: "Lycée Bonaparte", tone: "default" },
-    { label: "Disponibilité stage", value: "18 janv. 2027", tone: "emerald" },
-    { label: "Ateliers Pro (E6)", value: "GSB · Portfolio", tone: "emerald" },
-    { label: "Expérience DSI", value: "Compass Group", tone: "default" },
+    { label: "Formation", value: "BTS SIO 2 · SLAM", tone: "default" },
+    { label: "Lycée", value: "Bonaparte, Toulon", tone: "default" },
+    { label: "Stage recherché", value: "18 janv. 2027", tone: "emerald" },
+    { label: "AP présentés (E6)", value: "GSB · Portfolio", tone: "emerald" },
+    { label: "Dernier stage", value: "DSI Compass Group", tone: "default" },
   ],
 
-  /* Carte centre : Maîtrise par domaine (style barres fines + badges sémantiques) */
-  domainMastery: [
+  /* Carte centre : Domaines pratiqués (compteurs factuels de projets, pas de %) */
+  domainCoverage: [
+    {
+      tag: "WEB & FRONTEND",
+      tone: "emerald",
+      metric: "5 projets",
+      barWidth: 85,
+      detail: "HTML5, CSS3, JavaScript ES6, PHP 8, templates MVC",
+    },
     {
       tag: "BACKEND & BDD",
-      tone: "emerald",
-      score: "88%",
-      pct: 88,
-      detail: "PHP 8 MVC/POO, Symfony, Python FastAPI, MySQL, PostgreSQL, PDO",
-    },
-    {
-      tag: "WEB FRONTEND",
       tone: "amber",
-      score: "85%",
-      pct: 85,
-      detail: "HTML5, CSS3, JavaScript ES6, Bootstrap, UI responsive",
+      metric: "4 projets",
+      barWidth: 70,
+      detail: "PHP 8 PDO, Python FastAPI / WebSockets, MySQL, SQLite / Room",
     },
     {
       tag: "MOBILE & DESKTOP",
       tone: "orange",
-      score: "82%",
-      pct: 82,
-      detail: "Android Kotlin / Jetpack Compose, Room, C# .NET 10 / WebView2",
+      metric: "3 projets",
+      barWidth: 55,
+      detail: "Android Kotlin (Jetpack Compose, Room, Hilt), C# .NET 10 / WebView2",
     },
     {
-      tag: "IA & RÉSEAUX",
+      tag: "SYSTÈMES & RÉSEAUX",
       tone: "red",
-      score: "78%",
-      pct: 78,
-      detail: "IA locale (TTS/LLM), Cybersécurité OWASP, Cisco RISC (VLAN/IP/DNS)",
+      metric: "Bac RISC + 2",
+      barWidth: 48,
+      detail: "Linux, VLAN / DHCP / DNS (Cisco), VPN Tailscale, sécurité OWASP",
     },
   ],
 
-  /* Carte droite : Suivi épreuves E5 / E6 */
+  /* Carte droite : Suivi des épreuves BTS */
   examReadiness: {
     rows: [
       { label: "Épreuve E5 (Support & Services)", value: "6/6 blocs", tone: "emerald" },
-      { label: "Épreuve E6 (Conception SLAM)", value: "AP actifs", tone: "default" },
-      { label: "Veille Technologique", value: "6 dossiers", tone: "default" },
+      { label: "Épreuve E6 (Conception SLAM)", value: "GSB + docs", tone: "default" },
+      { label: "Veille technologique", value: "6 fiches", tone: "default" },
     ],
-    note: "Référentiel BTS SIO SLAM (Lycée Bonaparte) : contrôle de version Git/GitHub, architecture MVC, tests, documentation technique et veille continue.",
+    note: "Basé sur le référentiel BTS SIO SLAM : gestion de version Git, requêtes préparées PDO, tests, documentation technique et veille suivie.",
   },
 
-  /* Barres horizontales bas droite : Répartition stack technique */
+  /* Barres horizontales bas droite : Répartition factuelle par techno */
   techUsageBars: [
-    { name: "HTML5 / CSS3 / JavaScript ES6", count: "5 projets", pct: 95 },
-    { name: "Git / GitHub / CI-CD Pages", count: "7 projets", pct: 100 },
-    { name: "Python (FastAPI / Scripts / IA)", count: "3 projets", pct: 78 },
-    { name: "SQL (MySQL / PostgreSQL / SQLite)", count: "4 projets", pct: 84 },
-    { name: "PHP 8 (POO / MVC / Symfony / PDO)", count: "2 projets", pct: 72 },
-    { name: "Kotlin / Jetpack Compose (Android)", count: "2 projets", pct: 70 },
-    { name: "C# / .NET 10 / Extension Chromium", count: "1 projet", pct: 58 },
-    { name: "Réseaux & Systèmes (Linux / Cisco)", count: "Bac RISC", pct: 66 },
+    { name: "Git / GitHub / Actions", count: "7 / 7 projets", pct: 100 },
+    { name: "HTML5 / CSS3 / JavaScript", count: "5 / 7 projets", pct: 71 },
+    { name: "SQL (MySQL / SQLite / Room)", count: "4 / 7 projets", pct: 57 },
+    { name: "Python (FastAPI / Pytest)", count: "2 / 7 projets", pct: 29 },
+    { name: "Kotlin / Jetpack Compose", count: "2 / 7 projets", pct: 29 },
+    { name: "PHP 8 (POO / MVC / PDO)", count: "1 AP complet", pct: 24 },
+    { name: "C# / .NET 10 / WebView2", count: "1 appli PC", pct: 20 },
+    { name: "Réseaux (Cisco / Tailscale)", count: "Bac RISC + IA", pct: 34 },
   ],
 
-  /* Projets BTS SIO + Stages + Projets personnels */
+  /* Projets avec ton direct + difficulté rencontrée + vrai extrait de code */
   projects: [
     {
-      id: "PRJ-007",
+      id: "AP-01",
       title: "GSB — AppliFrais (Atelier Professionnel E6)",
       shortDesc:
-        "Application web métier de gestion et validation des frais des visiteurs médicaux en PHP 8 MVC/POO.",
+        "Application intranet PHP 8 MVC/POO de saisie et validation des frais des visiteurs médicaux.",
       category: "BTS / E6",
       badgeText: "AP BTS E6",
       badgeTone: "cyan",
-      status: "EN ÉVOLUTION",
+      status: "EN COURS",
       date: "2025 – 2026",
       context: "BTS SIO SLAM — Lycée Bonaparte (Atelier Professionnel)",
       overview:
-        "Développement, sécurisation et maintenance évolutive de l'application intranet GSB (Galaxy Swiss Bourdin) permettant aux visiteurs médicaux de saisir leurs fiches de frais et aux comptables de les contrôler, valider et clôturer.",
-      architecture:
-        "Architecture MVC stricte en PHP 8 orienté objet avec autoloading Composer (PSR-4), couche d'accès aux données MySQL via PDO et requêtes préparées, scripts batch de clôture mensuelle et documentation auto-générée via phpDocumentor.",
-      features: [
-        "Authentification sécurisée et séparation des rôles (Visiteur médical / Comptable)",
-        "Saisie et calcul automatique des frais forfaitisés et hors forfait",
-        "Requêtes SQL préparées (PDO) contre les injections SQL et échappement XSS",
-        "Script automatisé de clôture de fiches (clotureFiches.php) et jeu d'essai",
-        "Documentation technique complète (phpDocumentor) et tests unitaires/fonctionnels",
+        "Maintenance évolutive et sécurisation de l'application intranet GSB. Les visiteurs médicaux saisissent leurs frais (forfait et hors forfait) chaque mois, puis les comptables vérifient, valident et suivent les remboursements.",
+      built: [
+        "Architecture MVC en PHP 8 orienté objet avec autoloading Composer (PSR-4)",
+        "Connexion MySQL centralisée en Singleton (PdoGsb) avec requêtes préparées PDO",
+        "Gestion de deux rôles distincts (visiteur et comptable) réunis dans l'authentification",
+        "Script de clôture mensuelle (clotureFiches.php) et génération de doc phpDocumentor",
       ],
+      challenge:
+        "Faire cohabiter les comptes visiteurs et comptables dans un même flux de connexion sans dupliquer les contrôleurs ni ouvrir de faille SQL : résolu avec une requête préparée UNION renvoyant le rôle et une vérification systématique du hash mot de passe.",
+      codeSnippet: {
+        file: "src/Modeles/PdoGsb.php",
+        lang: "PHP 8 / PDO",
+        code: `public function getInfosVisiteur($login, $mdp = '')
+{
+    $requetePrepare = $this->connexion->prepare(
+        'SELECT visiteur.id AS id, visiteur.nom AS nom, '
+        . 'visiteur.prenom AS prenom, visiteur.email AS email, "visiteur" AS role '
+        . 'FROM visiteur WHERE visiteur.login = :unLogin '
+        . 'UNION '
+        . 'SELECT comptable.id AS id, comptable.nom AS nom, '
+        . 'comptable.prenom AS prenom, comptable.email AS email, "comptable" AS role '
+        . 'FROM comptable WHERE comptable.login = :unLogin'
+    );
+    $requetePrepare->bindParam(':unLogin', $login, PDO::PARAM_STR);
+    $requetePrepare->execute();
+    return $requetePrepare->fetch(PDO::FETCH_ASSOC);
+}`,
+      },
       stack: ["PHP 8", "MVC / POO", "MySQL", "PDO", "Composer PSR-4", "phpDocumentor", "Git"],
       e5Blocks: ["B1", "B2", "B4", "B5"],
-      links: [
-        { label: "Profil GitHub", url: "https://github.com/link13alpha140" },
-      ],
+      links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
     },
     {
-      id: "PRJ-006",
-      title: "Azélia — Écosystème Compagnon IA Local Full-Stack",
+      id: "DEV-02",
+      title: "GSBspot — Mini-jeux web multijoueurs en temps réel",
       shortDesc:
-        "Plateforme multi-clients (Backend FastAPI, App Android Kotlin, Overlay Desktop) avec synthèse vocale IA fine-tunée en local.",
-      category: "IA & FULL-STACK",
-      badgeText: "IA FULL-STACK",
-      badgeTone: "emerald",
-      status: "PRODUCTION LOCALE",
-      date: "2026",
-      context: "Projet Personnel Avancé — Architecture Distribuée & IA Locale",
-      overview:
-        "Conception complète d'un assistant IA personnel exécuté localement avec synchronisation temps réel entre un PC fixe (GPU), un PC portable et un smartphone Android via réseau privé sécurisé Tailscale.",
-      architecture:
-        "Micro-services Python FastAPI (mémoire conversationnelle persistante unifiée, pipeline LLM & synthèse vocale Qwen3-TTS LoRA fine-tunée sur RTX 4060), client mobile natif Android (Kotlin / Jetpack Compose) et overlay desktop léger connecté par API REST.",
-      features: [
-        "Historique conversationnel unifié et synchronisé entre l'application mobile et l'overlay desktop",
-        "Synthèse vocale neurale locale (fine-tuning LoRA, 100 % hors cloud)",
-        "Intégration native avec mes autres outils (AramisScanV2 & AramisPlay)",
-        "Communication sécurisée à distance hors Wi-Fi local via VPN mesh Tailscale",
-        "Gestion de contexte visuel et réponses adaptatives à faible latence",
-      ],
-      stack: ["Python", "FastAPI", "Kotlin", "Jetpack Compose", "PyTorch / LoRA", "Tailscale", "REST API"],
-      e5Blocks: ["B1", "B4", "B5", "B6"],
-      links: [
-        { label: "GitHub", url: "https://github.com/link13alpha140" },
-      ],
-    },
-    {
-      id: "PRJ-005",
-      title: "GSBspot — Plateforme Web de Mini-Jeux Temps Réel",
-      shortDesc:
-        "Hub de mini-jeux multijoueurs quotidiens avec salons privés, WebSockets, scores en direct et anti-triche côté serveur.",
+        "Serveur FastAPI + WebSockets gérant des salons privés, plusieurs mini-jeux et la validation des scores côté serveur.",
       category: "WEB",
-      badgeText: "WEB TEMPS RÉEL",
+      badgeText: "FASTAPI / WS",
       badgeTone: "cyan",
-      status: "DÉPLOYABLE",
+      status: "FONCTIONNEL",
       date: "2026",
-      context: "Projet Web Temps Réel — Architecture Client/Serveur",
+      context: "Projet Web Temps Réel — Client / Serveur",
       overview:
-        "Application web ludique regroupant plusieurs mini-jeux multijoueurs synchronisés (Borderspot, Moviespot, etc.) jouables en salons privés via codes à 4 lettres et liens d'invitation directs.",
-      architecture:
-        "Serveur Python FastAPI + Uvicorn gérant les états de parties en temps réel via WebSockets, validation stricte côté serveur (anti-triche), tests automatisés Pytest et déploiement continu prêt pour Render (render.yaml).",
-      features: [
-        "Création de rooms privées à 4 lettres et synchronisation temps réel par WebSockets",
-        "Logique de validation et calcul des scores sécurisés côté serveur",
-        "Interface web responsive ultra-rapide en HTML5 / CSS3 / JS Vanilla",
-        "Suite de tests automatisés (pytest) couvrant la logique métier des jeux",
+        "Application web de mini-jeux quotidiens jouables à plusieurs dans des salons privés (code à 4 lettres ou lien direct), pensée pour tourner aussi bien en local que sur Render.",
+      built: [
+        "Serveur Python FastAPI + Uvicorn gérant l'état des parties et les salons en WebSockets",
+        "Validation des réponses et calcul des scores uniquement côté serveur (anti-triche)",
+        "Middleware HTTP no-cache sur les assets et rooms pour éviter les désynchronisations client",
+        "Tests automatisés avec Pytest sur la logique des manches et des scores",
       ],
+      challenge:
+        "Éviter qu'un joueur qui recharge sa page ou dont le navigateur met le JS en cache ne désynchronise toute la manche : résolu avec un état PlayerState centralisé côté serveur et des en-têtes Cache-Control stricts.",
+      codeSnippet: {
+        file: "server.py",
+        lang: "Python / FastAPI",
+        code: `@app.middleware("http")
+async def add_no_cache_headers(request: Request, call_next):
+    response = await call_next(request)
+    path = request.url.path
+    if path == "/" or path.startswith("/room/") or path.endswith((".js", ".css", ".html")):
+        response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+    return response
+
+@dataclass
+class PlayerState:
+    player_id: str
+    name: str
+    color: str
+    ws: WebSocket
+    total_score: int = 0
+    rounds_won: int = 0`,
+      },
       stack: ["Python", "FastAPI", "WebSockets", "HTML5 / CSS3", "JavaScript", "Pytest", "Render"],
       e5Blocks: ["B3", "B4", "B5"],
-      links: [
-        { label: "GitHub", url: "https://github.com/link13alpha140" },
-      ],
+      links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
     },
     {
-      id: "PRJ-004",
-      title: "AramisScanV2 — Application Mobile Android (Kotlin)",
+      id: "DEV-03",
+      title: "AramisScanV2 — Application Android native (Kotlin)",
       shortDesc:
-        "Application Android native de lecture et gestion de bibliothèque hors-ligne en Kotlin, Jetpack Compose et Room.",
+        "Lecteur et gestionnaire de bibliothèque hors-ligne en Kotlin, Jetpack Compose, Room et Hilt.",
       category: "MOBILE",
       badgeText: "ANDROID KOTLIN",
       badgeTone: "emerald",
       status: "APK SIGNÉ v2.0",
       date: "2026",
-      context: "Projet Personnel — Développement Mobile Natif Android",
+      context: "Projet Personnel — Développement Mobile Android",
       overview:
-        "Développement complet d'une application Android moderne orientée performance et confort de lecture, avec gestion de bibliothèque locale, suivi de progression et synchronisation cloud/assistant.",
-      architecture:
-        "Architecture MVVM moderne en Kotlin avec UI déclarative Jetpack Compose (Material 3), base de données locale SQLite via Room, injection de dépendances Hilt, coroutines/Flow et signature d'APK release.",
-      features: [
-        "Interface Material 3 fluide construite intégralement en Jetpack Compose",
-        "Persistance locale structurée (Room / SQLite) avec suivi de progression",
-        "Architecture propre MVVM + injection de dépendances (Hilt)",
-        "Compilation, signature cryptographique et distribution d'APK versionnés",
+        "Application Android native conçue pour gérer une bibliothèque de lecture locale, suivre l'avancement des chapitres et fonctionner proprement hors-ligne.",
+      built: [
+        "Interface en Jetpack Compose (Material 3) structurée en MVVM",
+        "Base de données SQLite locale gérée avec Room (DAO, relations, transactions)",
+        "Injection de dépendances via Hilt et opérations asynchrones avec Coroutines / Flow",
+        "Build Gradle release et signature d'APK pour déploiement sur téléphone",
       ],
-      stack: ["Kotlin", "Jetpack Compose", "Android SDK", "Room SQLite", "Hilt DI", "MVVM", "Gradle"],
+      challenge:
+        "Mettre à jour la liste des chapitres d'un titre sans laisser de données orphelines en base ni casser la progression : utilisation de transactions Room (@Transaction) et d'une requête SQL de nettoyage (gc).",
+      codeSnippet: {
+        file: "core/db/dao/ChaptersDao.kt",
+        lang: "Kotlin / Room SQL",
+        code: `@Dao
+abstract class ChaptersDao {
+    @Query("SELECT * FROM chapters WHERE manga_id = :mangaId ORDER BY \`index\` ASC")
+    abstract suspend fun findAll(mangaId: Long): List<ChapterEntity>
+
+    @Query("DELETE FROM chapters WHERE manga_id NOT IN " +
+           "(SELECT manga_id FROM history WHERE deleted_at = 0) " +
+           "AND manga_id NOT IN (SELECT manga_id FROM favourites WHERE deleted_at = 0)")
+    abstract suspend fun gc()
+
+    @Transaction
+    open suspend fun replaceAll(mangaId: Long, entities: Collection<ChapterEntity>) {
+        deleteAll(mangaId)
+        insert(entities)
+    }
+}`,
+      },
+      stack: ["Kotlin", "Jetpack Compose", "Room SQLite", "Hilt", "Coroutines", "Android SDK"],
       e5Blocks: ["B1", "B4", "B5", "B6"],
-      links: [
-        { label: "GitHub", url: "https://github.com/link13alpha140" },
-      ],
+      links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
     },
     {
-      id: "PRJ-003",
-      title: "AramisPlay — App Desktop C# .NET & Extension Chromium",
+      id: "DEV-04",
+      title: "AramisPlay — Appli Windows C# .NET & Extension navigateur",
       shortDesc:
-        "Tableau de bord Windows basse consommation (C# .NET 10 / WebView2) couplé à une extension navigateur Manifest V3.",
+        "Client desktop Windows basse consommation (C# .NET 10 / WebView2) synchronisé avec une extension Chromium Manifest V3.",
       category: "DESKTOP",
-      badgeText: "DESKTOP C#",
+      badgeText: "C# / .NET 10",
       badgeTone: "amber",
       status: "COMPILÉ .EXE",
       date: "2026",
-      context: "Projet Personnel — Développement Logiciel Windows & Extension Web",
+      context: "Projet Personnel — Logiciel Windows & Extension Chrome",
       overview:
-        "Logiciel Windows autonome permettant de suivre un catalogue d'animés VOSTFR, de recevoir des alertes de sorties en temps réel et de synchroniser automatiquement l'historique depuis le navigateur.",
-      architecture:
-        "Application hybride C# .NET 10 + Microsoft WebView2 avec mode veille ultra-léger (destruction du rendu UI à la fermeture, 0 % GPU, ~15 Mo RAM), sauvegardes JSON automatiques quotidiennes et extension Chromium (Manifest V3) communicant en local.",
-      features: [
-        "Double mode d'économie de ressources (Veille système 0 % GPU ou Fermeture totale 0 Mo RAM)",
-        "Extension navigateur compatible Chrome, Edge, Brave, Opera GX (Manifest V3)",
-        "Synchronisation différée automatique dès la réouverture du logiciel",
-        "Système de sauvegardes locales incrémentales et cache de métadonnées",
+        "Tableau de bord local Windows pour suivre les sorties d'épisodes VOSTFR et recevoir des notifications système, couplé à une extension navigateur qui remonte automatiquement l'historique visionné.",
+      built: [
+        "Backend local C# .NET 10 exposant une petite API HTTP locale pour l'interface et l'extension",
+        "Mode veille légère dans le tray Windows : la fenêtre WebView2 est détruite à la fermeture (0 % GPU, ~15 Mo RAM)",
+        "Extension Chromium Manifest V3 compatible Chrome, Edge, Brave et Opera GX",
+        "Sauvegardes JSON automatiques quotidiennes de la bibliothèque locale",
       ],
-      stack: ["C#", ".NET 10", "WebView2", "JavaScript", "Chrome Extension MV3", "JSON"],
+      challenge:
+        "Garder la surveillance active sans monopoliser 300 Mo de RAM comme une appli Electron classique : j'ai séparé le contexte tray Windows (TrayApplicationContext) de la fenêtre WebView2, qui n'est instanciée qu'à la demande.",
+      codeSnippet: {
+        file: "AramisPlay/TrayApplicationContext.cs",
+        lang: "C# / .NET 10",
+        code: `_storage = new StorageService();
+_aniList = new AniListService(_storage);
+_animeSama = new AnimeSamaService(_storage);
+_checker = new EpisodeCheckerService(_storage, _animeSama);
+_discovery = new DiscoveryService(_storage, _aniList, _animeSama);
+
+_server = new LocalApiServer(
+    _storage, _aniList, _animeSama, _checker, _discovery,
+    requestQuitApp: () => _uiContext.Post(_ => ExitCompletely(), null),
+    requestShowWindow: () => _uiContext.Post(_ => ShowMainWindow(), null));`,
+      },
+      stack: ["C#", ".NET 10", "WebView2", "JavaScript", "Chrome MV3", "JSON"],
       e5Blocks: ["B1", "B4", "B5", "B6"],
-      links: [
-        { label: "GitHub", url: "https://github.com/link13alpha140" },
-      ],
+      links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
     },
     {
-      id: "PRJ-002",
-      title: "Portfolio Numérique BTS SIO (Terminal MDT)",
+      id: "DEV-05",
+      title: "Azélia — Assistant IA local multi-clients",
       shortDesc:
-        "Site vitrine professionnel en HTML5/CSS3/JS natif déployé par CI/CD GitHub Actions sur GitHub Pages.",
+        "Backend FastAPI avec synthèse vocale fine-tunée en local (LoRA sur GPU), relié à une appli Android et un overlay PC.",
+      category: "IA & BACKEND",
+      badgeText: "PYTHON / IA",
+      badgeTone: "emerald",
+      status: "EN USAGE LOCAL",
+      date: "2026",
+      context: "Projet Personnel — Backend Python, Android & IA Locale",
+      overview:
+        "Assistant vocal et textuel auto-hébergé sur mon PC (RTX 4060) afin de garder toutes les données en local, accessible aussi bien depuis mon PC que depuis mon téléphone Android en dehors du Wi-Fi.",
+      built: [
+        "API FastAPI centralisant l'historique de conversation partagé entre le téléphone et l'overlay PC",
+        "Entraînement LoRA d'un modèle de synthèse vocale (Qwen3-TTS 1.7B) exécuté en local sur GPU",
+        "Client mobile Android (Kotlin) et overlay PC connectés au même backend via VPN mesh Tailscale",
+        "Connecteurs vers mes autres projets locaux (AramisScanV2 et AramisPlay)",
+      ],
+      challenge:
+        "Conserver un historique cohérent entre plusieurs appareils sans serveur cloud public et faire tourner le modèle vocal dans les 8 Go de VRAM d'une RTX 4060 : stockage unifié côté FastAPI, optimisation mémoire PyTorch et tunnel privé Tailscale.",
+      codeSnippet: null,
+      stack: ["Python", "FastAPI", "Kotlin", "PyTorch / LoRA", "Tailscale VPN", "REST API"],
+      e5Blocks: ["B1", "B4", "B5", "B6"],
+      links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
+    },
+    {
+      id: "WEB-06",
+      title: "Portfolio BTS SIO SLAM (ce site)",
+      shortDesc:
+        "Site statique en HTML5, CSS3 et JavaScript vanilla déployé par GitHub Actions sur GitHub Pages.",
       category: "BTS / E5",
-      badgeText: "IDENTITÉ PRO",
+      badgeText: "GITHUB PAGES",
       badgeTone: "cyan",
       status: "EN LIGNE",
       date: "2025 – 2026",
       context: "Épreuve E5 & Identité Numérique — BTS SIO SLAM",
       overview:
-        "Conception et refonte complète de mon portfolio BTS SIO sous forme de console tactique sombre (MDT), pensé pour la présentation fluide devant le jury E5/E6 ainsi que pour les recruteurs.",
-      architecture:
-        "Application statique sans dépendance lourde (HTML5 sémantique, CSS3 custom properties, JS ES6 piloté par un fichier data.js centralisé), utilisable 100 % hors-ligne et déployée automatiquement sur GitHub Pages via GitHub Actions.",
-      features: [
-        "Navigation instantanée par onglets et raccourcis clavier (touches 1 à 6) idéale pour l'oral",
-        "Matrice interactive des 6 blocs de compétences E5 reliée aux fiches projets",
-        "Zéro dépendance externe bloquante : fonctionnement garanti même sans Wi-Fi",
-        "Déploiement continu automatisé via GitHub Actions (.github/workflows/static.yml)",
+        "Refonte complète de mon portfolio BTS SIO en HTML/CSS/JS pur sans framework lourd, afin de maîtriser tout le code source, garantir un chargement rapide et pouvoir l'ouvrir hors-ligne le jour de l'oral.",
+      built: [
+        "Séparation claire entre structure (index.html), style (style.css), données (data.js) et rendu (app.js)",
+        "Navigation par onglets avec gestion de l'URL (#projets, #competences, #veille…)",
+        "Matrice E5 interactive reliant chaque bloc de compétences aux fiches projets",
+        "Déploiement automatique à chaque push sur main via GitHub Actions",
       ],
+      challenge:
+        "Faire un site dynamique (filtres, recherche, modales, onglets) sans dépendre d'un serveur ni de fetch() bloqué par CORS en file:// : chargement des données via un module global js/data.js.",
+      codeSnippet: {
+        file: ".github/workflows/static.yml",
+        lang: "YAML / GitHub Actions",
+        code: `on:
+  push:
+    branches: ["main"]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - uses: actions/deploy-pages@v4`,
+      },
       stack: ["HTML5", "CSS3", "JavaScript ES6", "Git", "GitHub Actions", "GitHub Pages"],
       e5Blocks: ["B3", "B4", "B5", "B6"],
       links: [
         { label: "Site en ligne", url: "https://link13alpha140.github.io" },
-        {
-          label: "Dépôt GitHub",
-          url: "https://github.com/link13alpha140/link13alpha140.github.io",
-        },
+        { label: "Code source", url: "https://github.com/link13alpha140/link13alpha140.github.io" },
       ],
     },
     {
-      id: "PRJ-001",
-      title: "Portail Web de Recensement — Gendarmerie Maritime",
+      id: "STG-07",
+      title: "Site de recensement des unités — Gendarmerie Maritime",
       shortDesc:
-        "Conception d'un site web interne de présentation et recensement des unités du groupement GGMARMEDI (Toulon).",
+        "Site HTML/CSS réalisé en autonomie lors de mon stage au SSIC (GGMARMEDI, Toulon).",
       category: "STAGE",
       badgeText: "STAGE SSIC",
       badgeTone: "amber",
@@ -334,116 +362,111 @@ window.PORTFOLIO_DATA = {
       date: "2021",
       context: "Stage Conception Web (SSIC) — Gendarmerie Maritime, Toulon",
       overview:
-        "Première réalisation web complète en milieu professionnel au sein du Service des Systèmes d'Information et de Communication (SSIC) de la Gendarmerie Maritime de Méditerranée.",
-      architecture:
-        "Site statique multi-pages structuré en HTML5 et CSS3 sur mesure, élaboré à partir du recueil direct des besoins auprès des commandants d'unités (brigades littorales, brigades de recherches, vedettes et états-majors).",
-      features: [
-        "Recueil des besoins fonctionnels et éditoriaux auprès des commandants d'unités",
-        "Architecture de navigation claire couvrant les unités de Méditerranée (Toulon, Marseille, Nice, Ajaccio, Hyères…)",
-        "Intégration HTML5/CSS3 autonome et livraison documentée en fin de stage",
+        "Premier projet web mené en milieu professionnel : recenser et présenter l'ensemble des unités du groupement Gendarmerie Maritime de Méditerranée.",
+      built: [
+        "Recueil direct des besoins auprès des commandants d'unités (brigades littorales, brigades de recherches, vedettes)",
+        "Arborescence multi-pages couvrant les unités de Méditerranée (Toulon, Marseille, Nice, Ajaccio, Hyères…)",
+        "Intégration HTML5 et CSS3 en autonomie complète et livraison en fin de stage",
       ],
-      stack: ["HTML5", "CSS3", "Recueil de besoins", "Architecture d'information"],
+      challenge:
+        "Organiser des informations hétérogènes issues d'une vingtaine d'unités dans une navigation simple et cohérente : création d'une charte CSS commune et d'un gabarit de fiche réutilisable.",
+      codeSnippet: null,
+      stack: ["HTML5", "CSS3", "Recueil de besoins", "Maquettage"],
       e5Blocks: ["B2", "B3", "B4"],
       links: [],
     },
   ],
 
-  /* 6 Blocs officiels de compétences BTS SIO (Épreuve E5 - Tableau de Synthèse) */
+  /* 6 Blocs officiels E5 — compteur factuel de réalisations (zéro %) */
   e5Competencies: [
     {
       code: "B1",
       title: "Gérer le patrimoine informatique",
-      pct: 90,
       items: [
-        "Recenser et identifier les ressources numériques (matériel, bases de données, dépôts Git)",
-        "Exploiter des référentiels, normes et standards (PSR-4, MVC, SQL, WCAG)",
-        "Mettre en place et vérifier les niveaux d'habilitation (rôles Visiteur/Comptable GSB)",
-        "Gérer des sauvegardes incrémentales et la continuité de service",
+        "Recenser et structurer les ressources (bases de données, dépôts Git, environnements locaux)",
+        "Respecter les normes et standards (PSR-4, MVC, SQL préparé, HTML sémantique)",
+        "Gérer les niveaux d'habilitation (séparation visiteur / comptable sur GSB)",
+        "Mettre en place des sauvegardes locales incrémentales (AramisPlay)",
       ],
-      projects: ["PRJ-007", "PRJ-006", "PRJ-004", "PRJ-003"],
+      projects: ["AP-01", "DEV-03", "DEV-04", "DEV-05"],
     },
     {
       code: "B2",
       title: "Répondre aux incidents et aux demandes d'assistance et d'évolution",
-      pct: 88,
       items: [
-        "Collecter, suivre et orienter des demandes utilisateurs (stages DSI Compass Group & MP Technologie)",
-        "Traiter des demandes concernant les applications (correctifs et évolutions GSB)",
-        "Diagnostiquer les pannes matérielles, logicielles et réseau (Bac Pro RISC + stages)",
+        "Recueillir et suivre des demandes utilisateurs (stages DSI Compass Group, MP Technologie, SSIC)",
+        "Corriger des anomalies et développer des évolutions fonctionnelles (GSB)",
+        "Diagnostiquer des pannes matérielles, logicielles et réseau (Bac Pro SN RISC)",
       ],
-      projects: ["PRJ-007", "PRJ-001"],
+      projects: ["AP-01", "STG-07"],
     },
     {
       code: "B3",
       title: "Développer la présence en ligne de l'organisation",
-      pct: 92,
       items: [
-        "Participer à la valorisation de l'image sur les médias numériques (Portfolio & SEO)",
-        "Concevoir et faire évoluer des sites web statiques et dynamiques responsives",
-        "Publier et administrer des applications web en ligne (GitHub Pages, Render)",
+        "Concevoir et maintenir un site statique responsive (Portfolio, GGMARMEDI)",
+        "Publier et administrer des services web en ligne (GitHub Pages, Render)",
+        "Soigner le référencement de base et l'accessibilité (balises sémantiques, métadonnées)",
       ],
-      projects: ["PRJ-005", "PRJ-002", "PRJ-001"],
+      projects: ["DEV-02", "WEB-06", "STG-07"],
     },
     {
       code: "B4",
       title: "Travailler en mode projet",
-      pct: 90,
       items: [
-        "Analyser les objectifs et les modalités d'organisation d'un projet (Merise MCD/MLD, UML)",
-        "Planifier les activités et découper les livrables (méthodes Agiles, tickets)",
-        "Versionner et collaborer avec Git / GitHub (branches, commits atomiques, merges)",
+        "Analyser un besoin et modéliser les données (Merise MCD/MLD, UML)",
+        "Découper les tâches et suivre l'avancement (méthodes Agiles, backlog)",
+        "Versionner le code avec Git / GitHub (branches, commits propres, fusions)",
       ],
-      projects: ["PRJ-007", "PRJ-006", "PRJ-005", "PRJ-004", "PRJ-003", "PRJ-002"],
+      projects: ["AP-01", "DEV-02", "DEV-03", "DEV-04", "DEV-05", "WEB-06"],
     },
     {
       code: "B5",
       title: "Mettre à disposition des utilisateurs un service informatique",
-      pct: 88,
       items: [
-        "Réaliser les tests d'intégration, unitaires et fonctionnels (Pytest, jeux d'essais GSB)",
-        "Déployer un service (CI/CD GitHub Actions, APK signé Android, exécutable Windows .exe)",
-        "Accompagner les utilisateurs grâce à une documentation claire (README, phpDocumentor)",
+        "Écrire et exécuter des tests (Pytest sur GSBspot, jeux d'essais sur GSB)",
+        "Déployer sur différentes cibles : GitHub Actions, Render, APK Android signé, .exe Windows",
+        "Rédiger la documentation technique et d'installation (README, phpDocumentor)",
       ],
-      projects: ["PRJ-007", "PRJ-006", "PRJ-005", "PRJ-004", "PRJ-003", "PRJ-002"],
+      projects: ["AP-01", "DEV-02", "DEV-03", "DEV-04", "DEV-05", "WEB-06"],
     },
     {
       code: "B6",
       title: "Organiser son développement professionnel",
-      pct: 95,
       items: [
-        "Mettre en place un environnement d'apprentissage personnel (auto-formation Kotlin, FastAPI, IA)",
-        "Mettre en œuvre des outils et stratégies de veille informationnelle active",
-        "Gérer son identité professionnelle (GitHub, CV ATS/Photo, Portfolio en ligne)",
+        "Auto-formation continue sur Kotlin / Compose, Python FastAPI, C# .NET 10 et IA locale",
+        "Mise en place d'une veille technologique régulière et documentée",
+        "Gestion de mon identité professionnelle en ligne (GitHub, portfolio, CV)",
       ],
-      projects: ["PRJ-006", "PRJ-004", "PRJ-003", "PRJ-002"],
+      projects: ["DEV-03", "DEV-04", "DEV-05", "WEB-06"],
     },
   ],
 
-  /* Bonnes pratiques exigées pour l'épreuve E5 (issues du README BTS SIO) */
+  /* Bonnes pratiques (E5) */
   goodPractices: [
     {
-      title: "Normes & Standards",
-      desc: "Respect de PSR-4 / MVC en PHP 8, HTML5 sémantique, séparation stricte données/vues/logique et principes OWASP (PDO préparé, échappement XSS).",
+      title: "Normes & sécurité",
+      desc: "Autoloading PSR-4, MVC strict, requêtes SQL préparées (PDO) et échappement des sorties contre XSS.",
     },
     {
-      title: "Versioning & CI/CD",
-      desc: "Utilisation systématique de Git & GitHub (branches dédiées, historique propre, déploiement automatisé GitHub Actions).",
+      title: "Git & CI/CD",
+      desc: "Versioning systématique sur GitHub, branches dédiées et déploiement automatisé avec GitHub Actions.",
     },
     {
-      title: "Tests & Qualité",
-      desc: "Jeux d'essais métier sur GSB, tests automatisés Pytest sur GSBspot, vérification multi-résolutions et tests hors-ligne.",
+      title: "Tests",
+      desc: "Tests automatisés Pytest sur la logique serveur (GSBspot) et jeux d'essais fonctionnels sur GSB.",
     },
     {
       title: "Documentation",
-      desc: "Génération phpDocumentor, README structurés orientés installation/usage et schémas de conception Merise (MCD/MLD) & UML.",
+      desc: "phpDocumentor sur le code PHP, README clairs pour lancer chaque projet et schémas Merise / UML.",
     },
     {
-      title: "Auto-formation continue",
-      desc: "Montée en compétence autonome sur Kotlin / Jetpack Compose, Python FastAPI, C# .NET 10 et l'exécution de modèles d'IA en local.",
+      title: "Auto-formation",
+      desc: "Apprentissage par la pratique en dehors des cours : Android Kotlin, C# .NET 10, WebSockets et IA locale.",
     },
   ],
 
-  /* Groupes techniques détaillés */
+  /* Groupes de compétences techniques */
   skillGroups: [
     {
       title: "Langages & Frameworks",
@@ -461,7 +484,7 @@ window.PORTFOLIO_DATA = {
       ],
     },
     {
-      title: "Bases de données & Conception",
+      title: "Bases de données & Modélisation",
       items: [
         "MySQL",
         "PostgreSQL",
@@ -479,7 +502,7 @@ window.PORTFOLIO_DATA = {
         "Composer",
         "VS Code / Android Studio",
         "NetBeans",
-        "Pytest / Tests fonctionnels",
+        "Pytest",
         "phpDocumentor",
         "Méthodes Agiles",
       ],
@@ -488,16 +511,16 @@ window.PORTFOLIO_DATA = {
       title: "Systèmes, Réseaux & Sécurité",
       items: [
         "Linux & Windows Server",
-        "Serveurs Web (Apache / Uvicorn)",
-        "Adressage IP / VLAN / DHCP / DNS",
+        "Apache / Uvicorn",
+        "IP / VLAN / DHCP / DNS",
         "Routage (Cisco Networking Academy)",
-        "VPN Mesh (Tailscale)",
-        "Sécurité applicative (OWASP)",
+        "Tailscale VPN",
+        "Bonnes pratiques OWASP",
       ],
     },
   ],
 
-  /* Expériences professionnelles & Stages */
+  /* Expériences & Stages */
   experiences: [
     {
       id: "EXP-05",
@@ -508,9 +531,9 @@ window.PORTFOLIO_DATA = {
       type: "STAGE BTS SIO 1",
       tone: "emerald",
       highlights: [
-        "Stage de 1re année de BTS SIO au sein de la Direction des Systèmes d'Information (DSI).",
-        "Participation aux projets d'innovation numérique, analyse des besoins métiers utilisateurs et suivi de solutions applicatives.",
-        "Immersion dans les processus IT d'un grand groupe (méthodes collaboratives, cadrage fonctionnel et livrables).",
+        "Stage de 1re année de BTS SIO au sein de la Direction des Systèmes d'Information.",
+        "Participation aux projets d'innovation numérique, recueil des besoins utilisateurs et suivi de solutions applicatives.",
+        "Découverte de l'organisation d'une DSI de grand groupe et du travail collaboratif en mode projet.",
       ],
     },
     {
@@ -522,9 +545,9 @@ window.PORTFOLIO_DATA = {
       type: "EXPÉRIENCE PRO",
       tone: "cyan",
       highlights: [
-        "Membre du Peloton d'Intervention et de Sûreté de la Gendarmerie de l'Air et de l'Espace (formation initiale à l'école de Fontainebleau).",
+        "Membre du Peloton d'Intervention et de Sûreté de la Gendarmerie de l'Air et de l'Espace (formation initiale à Fontainebleau).",
         "Protection du site ministériel de Paris-Balard et des autorités (Chef d'état-major des armées).",
-        "Développement d'une rigueur opérationnelle élevée, gestion du stress, sens des responsabilités et respect absolu des protocoles de sécurité.",
+        "Expérience marquante en matière de rigueur, d'esprit d'équipe, de gestion du stress et de respect des procédures de sécurité.",
       ],
     },
     {
@@ -536,8 +559,8 @@ window.PORTFOLIO_DATA = {
       type: "STAGE BAC PRO",
       tone: "amber",
       highlights: [
-        "Assistance technique de niveau 1/2 et support utilisateurs auprès d'entreprises clientes.",
-        "Diagnostic matériel et logiciel, préparation et déploiement de postes Windows en environnement professionnel.",
+        "Assistance technique et support utilisateurs auprès d'entreprises clientes.",
+        "Diagnostic matériel/logiciel et préparation de postes Windows.",
       ],
     },
     {
@@ -549,7 +572,7 @@ window.PORTFOLIO_DATA = {
       type: "STAGE BAC PRO",
       tone: "amber",
       highlights: [
-        "Accueil client, recueil des symptômes de panne et conseil technique.",
+        "Accueil client, diagnostic de pannes et devis d'intervention.",
         "Maintenance matérielle et logicielle sur ordinateurs, smartphones et équipements électroniques.",
       ],
     },
@@ -562,13 +585,13 @@ window.PORTFOLIO_DATA = {
       type: "STAGE BAC PRO",
       tone: "amber",
       highlights: [
-        "Recueil direct des besoins éditoriaux et structurels auprès des commandants d'unités.",
-        "Conception et réalisation en autonomie d'un site web en HTML5/CSS3 présentant les unités du groupement.",
+        "Recueil des besoins auprès des commandants d'unités.",
+        "Conception et réalisation d'un site web en HTML/CSS présentant les unités du groupement.",
       ],
     },
   ],
 
-  /* Formations */
+  /* Formation */
   education: [
     {
       degree: "BTS Services Informatiques aux Organisations (SIO) — Option SLAM",
@@ -576,7 +599,7 @@ window.PORTFOLIO_DATA = {
       period: "Sept. 2025 – Présent (2e année)",
       badge: "EN COURS",
       details:
-        "Option Solutions Logicielles et Applications Métiers : POO (PHP, Java, C#), architecture MVC/Symfony, bases de données relationnelles (MySQL/PostgreSQL), modélisation Merise/UML, cybersécurité applicative et conduite de projet.",
+        "Développement d'applications métiers : POO (PHP, Java, C#), MVC / Symfony, bases de données relationnelles (MySQL / PostgreSQL), Merise / UML, cybersécurité applicative et conduite de projet.",
     },
     {
       degree: "Bac Pro Systèmes Numériques (Option RISC) — Mention Très Bien",
@@ -584,113 +607,113 @@ window.PORTFOLIO_DATA = {
       period: "Sept. 2020 – Juil. 2023",
       badge: "MENTION TB",
       details:
-        "Option Réseaux Informatiques et Systèmes Communicants : infrastructure réseau, câblage, configuration routeurs/switchs, VLAN, DHCP, DNS, routage (Cisco Networking Academy) et maintenance systèmes.",
+        "Réseaux informatiques et systèmes communicants : câblage, configuration switchs/routeurs, VLAN, DHCP, DNS, routage (Cisco Networking Academy) et maintenance postes/serveurs.",
     },
   ],
 
-  /* Veille Technologique (Épreuve E5 BTS SIO) */
+  /* Veille technologique (E5) */
   veille: {
-    topic: "L'IA Générative Locale (Edge AI) & Sécurisation des Applications Métiers",
+    topic: "IA locale (Edge AI) & sécurité des applications qui intègrent des modèles",
     problematic:
-      "Comment intégrer des modèles d'IA (LLM, synthèse vocale, assistants) exécutés localement dans des applications métiers modernes sans compromettre la confidentialité des données (RGPD) ni les performances matérielles ?",
+      "Comment faire tourner des modèles d'IA (LLM, synthèse vocale) sur du matériel local ou en intranet afin de garder la maîtrise des données (RGPD) et limiter la dépendance aux API cloud ?",
     whyThisTopic:
-      "Thème directement connecté à mes réalisations concrètes (Azélia exécutée sur GPU local) et aux enjeux actuels des DSI : souveraineté des données, maîtrise des coûts API cloud et cybersécurité applicative.",
+      "J'ai choisi ce sujet parce que je l'applique directement dans mon projet Azélia sur GPU local, et parce que la confidentialité des données est un vrai sujet en DSI.",
     methodology: [
       {
-        tool: "Flux RSS & Agrégateurs (Feedly / Daily.dev)",
-        role: "Suivi quotidien automatisé des publications techniques (Hugging Face Blog, FastAPI, Kotlin Blog, CERT-FR).",
+        tool: "Flux RSS (Feedly / Daily.dev)",
+        role: "Lecture rapide plusieurs fois par semaine des blogs techniques (Hugging Face, Kotlin, FastAPI).",
       },
       {
-        tool: "GitHub Releases & Changelogs",
-        role: "Surveillance des sorties majeures (llama.cpp, Qwen, PyTorch, PHP 8.x, Android Jetpack) et des failles CVE.",
+        tool: "GitHub Releases",
+        role: "Suivi des dépôts clés (llama.cpp, PyTorch, PHP 8.x) pour repérer les optimisations et correctifs.",
       },
       {
-        tool: "Alertes & Veille Sécurité (CERT-FR / OWASP)",
-        role: "Contrôle des bulletins d'alerte sécurité et bonnes pratiques d'authentification / protection des API.",
+        tool: "CERT-FR & OWASP",
+        role: "Veille sur les failles applicatives courantes et les risques propres aux applis utilisant des LLM.",
       },
       {
-        tool: "Expérimentation pratique (POC)",
-        role: "Validation concrète des découvertes via des prototypes locaux (quantification GGUF, fine-tuning LoRA, benchmarks VRAM).",
+        tool: "Tests pratiques (POC)",
+        role: "Validation sur ma machine (mesure VRAM, latence, fine-tuning LoRA) plutôt que de rester sur de la théorie.",
       },
     ],
     entries: [
       {
         id: "VLL-006",
         date: "2026-11",
-        tag: "EDGE AI / TTS",
+        tag: "IA LOCALE / TTS",
         tone: "emerald",
-        title: "Modèles vocaux neuraux compacts et fine-tuning LoRA sur GPU grand public",
-        source: "Hugging Face / Qwen Research",
+        title: "Synthèse vocale neurale compacte et fine-tuning LoRA sur GPU 8 Go",
+        source: "Hugging Face / Qwen",
         url: "https://huggingface.co/blog",
         summary:
-          "Les architectures TTS récentes (1.7B paramètres) permettent désormais d'obtenir une synthèse vocale expressive et personnalisée sur un GPU 8 Go VRAM (type RTX 4060) via LoRA, évitant tout envoi audio vers des serveurs tiers.",
+          "Des modèles TTS autour de 1.7B paramètres tournent désormais localement sur une carte grand public (type RTX 4060) avec adaptation de voix via LoRA, sans rien envoyer sur un serveur externe.",
         impact:
-          "Mis en pratique sur mon projet Azélia : entraînement et déploiement local avec zéro coût d'API et confidentialité totale.",
+          "Testé et mis en place dans Azélia : coût API nul et aucune donnée audio envoyée dans le cloud.",
       },
       {
         id: "VLL-005",
         date: "2026-10",
         tag: "QUANTIFICATION",
         tone: "cyan",
-        title: "Quantification 4-bit (GGUF / AWQ) : exécuter des LLM performants en intranet",
-        source: "llama.cpp / GitHub",
+        title: "Quantification 4-bit (GGUF) : réduire la mémoire nécessaire pour héberger un LLM",
+        source: "llama.cpp (GitHub)",
         url: "https://github.com/ggml-org/llama.cpp",
         summary:
-          "La quantification en 4 bits divise par 3 à 4 l'empreinte mémoire des modèles de langage avec une perte de qualité minime, rendant possible l'hébergement d'assistants de code ou documentaires sur un serveur d'entreprise modeste.",
+          "La quantification en 4 bits divise par 3 à 4 la RAM/VRAM nécessaire avec une perte limitée, ce qui rend l'auto-hébergement envisageable sur un serveur interne modeste.",
         impact:
-          "Permet aux PME et DSI d'adopter l'IA générative tout en conservant leurs documents internes derrière leur pare-feu.",
+          "Permet d'envisager des assistants documentaires internes en entreprise sans sortir les fichiers du réseau local.",
       },
       {
         id: "VLL-004",
         date: "2026-09",
-        tag: "CYBERSÉCURITÉ",
+        tag: "SÉCURITÉ",
         tone: "red",
-        title: "OWASP Top 10 pour les applications intégrant des LLM (Prompt Injection & Fuite de données)",
+        title: "OWASP Top 10 pour les applis LLM : prompt injection et fuite de données",
         source: "OWASP Foundation",
         url: "https://genai.owasp.org/",
         summary:
-          "L'intégration d'un LLM dans une application métier introduit de nouvelles surfaces d'attaque : injection de prompt indirecte, exfiltration de contexte sensible et exécution non contrôlée d'outils backend.",
+          "Brancher un LLM sur une base de données ou des API crée des risques précis : détournement d'instructions (prompt injection) et exposition de données non autorisées.",
         impact:
-          "Principe appliqué : validation stricte côté serveur, principe du moindre privilège sur les endpoints API et cloisonnement des données.",
+          "Règle appliquée dans mes backends : ne jamais faire confiance aux entrées générées et valider chaque appel côté serveur.",
       },
       {
         id: "VLL-003",
         date: "2026-06",
-        tag: "RGPD / SOUVERAINETÉ",
+        tag: "RGPD",
         tone: "amber",
-        title: "Recommandations de la CNIL sur l'usage professionnel des IA génératives",
+        title: "Recommandations de la CNIL sur l'usage des IA génératives en entreprise",
         source: "CNIL",
         url: "https://www.cnil.fr/fr/intelligence-artificielle",
         summary:
-          "La CNIL rappelle l'interdiction d'injecter des données personnelles ou confidentielles clients dans des services IA publics non encadrés, encourageant le recours à des instances privées ou locales maîtrisées.",
+          "La CNIL insiste sur la nécessité de ne pas transmettre de données personnelles ou sensibles à des services IA tiers non encadrés, et d'encadrer les accès.",
         impact:
-          "Argument clé pour les entreprises et administrations (comme la DSI ou les organismes publics) souhaitant déployer des outils IA conformes.",
+          "Point important à connaître en BTS SIO pour conseiller une organisation entre API cloud et hébergement privé.",
       },
       {
         id: "VLL-002",
         date: "2026-04",
-        tag: "MOBILE / ANDROID",
+        tag: "ANDROID",
         tone: "cyan",
-        title: "Jetpack Compose & IA embarquée sur Android : vers des clients légers intelligents",
-        source: "Android Developers Blog",
+        title: "Jetpack Compose + Room : architecture moderne pour clients mobiles hors-ligne",
+        source: "Android Developers",
         url: "https://android-developers.googleblog.com/",
         summary:
-          "L'écosystème Android moderne combine UI déclarative Compose, stockage local Room et connectivité sécurisée vers des backends privés ou des accélérateurs NPU embarqués.",
+          "Combiner Compose, Room (SQLite) et Flow permet de construire des applis réactives qui restent utilisables sans connexion avant de se synchroniser.",
         impact:
-          "Orienté l'architecture de mes applications Android (AramisScanV2 et le client mobile Azélia).",
+          "Architecture retenue sur AramisScanV2 et sur le client mobile d'Azélia.",
       },
       {
         id: "VLL-001",
         date: "2026-02",
-        tag: "BACKEND / PYTHON",
+        tag: "BACKEND",
         tone: "emerald",
-        title: "FastAPI & architectures asynchrones pour orchestrer des pipelines IA et temps réel",
-        source: "FastAPI Documentation",
+        title: "FastAPI et WebSockets asynchrones pour des applis temps réel",
+        source: "FastAPI Docs",
         url: "https://fastapi.tiangolo.com/",
         summary:
-          "Grâce au typage Pydantic, à la génération automatique OpenAPI/Swagger et au support natif async/WebSockets, FastAPI s'impose comme le pont idéal entre les moteurs IA Python et les frontends Web/Mobile.",
+          "Le typage Pydantic, la documentation Swagger générée automatiquement et l'asynchrone natif rendent FastAPI très pratique pour servir à la fois du temps réel et des scripts Python IA.",
         impact:
-          "Adopté comme socle serveur sur GSBspot (WebSockets) et Azélia (API unifiée multi-clients).",
+          "Utilisé comme serveur sur GSBspot (multijoueur WebSockets) et sur le backend d'Azélia.",
       },
     ],
   },
