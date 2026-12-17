@@ -1,6 +1,6 @@
 /* ============================================================================
  * DONNÉES DU PORTFOLIO — AMADÉO VANMARCKE (BTS SIO OPTION SLAM)
- * Fichier unique à éditer pour ajouter un projet, un stage ou un article de veille.
+ * Fichier unique à éditer pour ajouter un projet, un screen, un stage ou une veille.
  * ============================================================================ */
 
 window.PORTFOLIO_DATA = {
@@ -11,7 +11,7 @@ window.PORTFOLIO_DATA = {
       "Développement Web, Mobile Android et Logiciel — Recherche de stage à partir du 18 janvier 2027.",
     roleRightMeta: "Mobilité : Paris & Toulon / Var · Permis B",
     headline: "Étudiant en 2e année de BTS SIO option SLAM — Lycée Bonaparte, Toulon",
-    bio: "En 2e année de BTS SIO option SLAM après un Bac Pro SN RISC et un an et demi comme Gendarme Adjoint Volontaire à Paris-Balard. Je code surtout du backend (PHP MVC, Python FastAPI), des applis Android en Kotlin et des outils desktop en C#. Je cherche un stage en développement web ou logiciel à compter du 18 janvier 2027.",
+    bio: "En 2e année de BTS SIO option SLAM après un Bac Pro SN RISC et un an et demi comme Gendarme Adjoint Volontaire à Paris-Balard. Je développe surtout du backend (PHP MVC, Python FastAPI), des applis Android en Kotlin et des outils desktop en C#. Je cherche un stage en développement web ou logiciel à compter du 18 janvier 2027.",
     email: "amadeo.vanmarcke83@gmail.com",
     github: "https://github.com/link13alpha140",
     githubHandle: "link13alpha140",
@@ -30,80 +30,7 @@ window.PORTFOLIO_DATA = {
     ],
   },
 
-  /* 6 compteurs factuels (0 pourcentage inventé) */
-  kpis: [
-    { value: "7", label: "PROJETS & AP", accent: "teal", icon: "code", targetTab: "projets" },
-    { value: "6 / 6", label: "BLOCS E5 COUVERTS", accent: "cyan", icon: "check", targetTab: "competences" },
-    { value: "5", label: "LANGAGES PRATIQUÉS", accent: "amber", icon: "terminal", targetTab: "competences" },
-    { value: "5", label: "EXPÉRIENCES & STAGES", accent: "red", icon: "briefcase", targetTab: "parcours" },
-    { value: "97/100", label: "TOEIC BRIDGE (B2)", accent: "slate", icon: "globe", targetTab: "contact" },
-    { value: "2027", label: "PROMO BTS SIO SLAM", accent: "slate", icon: "git", targetTab: "parcours" },
-  ],
-
-  /* Carte gauche : Environnement & Profil */
-  serviceSummary: [
-    { label: "Formation", value: "BTS SIO 2 · SLAM", tone: "default" },
-    { label: "Lycée", value: "Bonaparte, Toulon", tone: "default" },
-    { label: "Stage recherché", value: "18 janv. 2027", tone: "emerald" },
-    { label: "AP présentés (E6)", value: "GSB · Portfolio", tone: "emerald" },
-    { label: "Dernier stage", value: "DSI Compass Group", tone: "default" },
-  ],
-
-  /* Carte centre : Domaines pratiqués (compteurs factuels de projets, pas de %) */
-  domainCoverage: [
-    {
-      tag: "WEB & FRONTEND",
-      tone: "emerald",
-      metric: "5 projets",
-      barWidth: 85,
-      detail: "HTML5, CSS3, JavaScript ES6, PHP 8, templates MVC",
-    },
-    {
-      tag: "BACKEND & BDD",
-      tone: "amber",
-      metric: "4 projets",
-      barWidth: 70,
-      detail: "PHP 8 PDO, Python FastAPI / WebSockets, MySQL, SQLite / Room",
-    },
-    {
-      tag: "MOBILE & DESKTOP",
-      tone: "orange",
-      metric: "3 projets",
-      barWidth: 55,
-      detail: "Android Kotlin (Jetpack Compose, Room, Hilt), C# .NET 10 / WebView2",
-    },
-    {
-      tag: "SYSTÈMES & RÉSEAUX",
-      tone: "red",
-      metric: "Bac RISC + 2",
-      barWidth: 48,
-      detail: "Linux, VLAN / DHCP / DNS (Cisco), VPN Tailscale, sécurité OWASP",
-    },
-  ],
-
-  /* Carte droite : Suivi des épreuves BTS */
-  examReadiness: {
-    rows: [
-      { label: "Épreuve E5 (Support & Services)", value: "6/6 blocs", tone: "emerald" },
-      { label: "Épreuve E6 (Conception SLAM)", value: "GSB + docs", tone: "default" },
-      { label: "Veille technologique", value: "6 fiches", tone: "default" },
-    ],
-    note: "Basé sur le référentiel BTS SIO SLAM : gestion de version Git, requêtes préparées PDO, tests, documentation technique et veille suivie.",
-  },
-
-  /* Barres horizontales bas droite : Répartition factuelle par techno */
-  techUsageBars: [
-    { name: "Git / GitHub / Actions", count: "7 / 7 projets", pct: 100 },
-    { name: "HTML5 / CSS3 / JavaScript", count: "5 / 7 projets", pct: 71 },
-    { name: "SQL (MySQL / SQLite / Room)", count: "4 / 7 projets", pct: 57 },
-    { name: "Python (FastAPI / Pytest)", count: "2 / 7 projets", pct: 29 },
-    { name: "Kotlin / Jetpack Compose", count: "2 / 7 projets", pct: 29 },
-    { name: "PHP 8 (POO / MVC / PDO)", count: "1 AP complet", pct: 24 },
-    { name: "C# / .NET 10 / WebView2", count: "1 appli PC", pct: 20 },
-    { name: "Réseaux (Cisco / Tailscale)", count: "Bac RISC + IA", pct: 34 },
-  ],
-
-  /* Projets avec ton direct + difficulté rencontrée + vrai extrait de code */
+  /* Projets & Ateliers Professionnels */
   projects: [
     {
       id: "AP-01",
@@ -111,8 +38,6 @@ window.PORTFOLIO_DATA = {
       shortDesc:
         "Application intranet PHP 8 MVC/POO de saisie et validation des frais des visiteurs médicaux.",
       category: "BTS / E6",
-      badgeText: "AP BTS E6",
-      badgeTone: "cyan",
       status: "EN COURS",
       date: "2025 – 2026",
       context: "BTS SIO SLAM — Lycée Bonaparte (Atelier Professionnel)",
@@ -126,25 +51,12 @@ window.PORTFOLIO_DATA = {
       ],
       challenge:
         "Faire cohabiter les comptes visiteurs et comptables dans un même flux de connexion sans dupliquer les contrôleurs ni ouvrir de faille SQL : résolu avec une requête préparée UNION renvoyant le rôle et une vérification systématique du hash mot de passe.",
-      codeSnippet: {
-        file: "src/Modeles/PdoGsb.php",
-        lang: "PHP 8 / PDO",
-        code: `public function getInfosVisiteur($login, $mdp = '')
-{
-    $requetePrepare = $this->connexion->prepare(
-        'SELECT visiteur.id AS id, visiteur.nom AS nom, '
-        . 'visiteur.prenom AS prenom, visiteur.email AS email, "visiteur" AS role '
-        . 'FROM visiteur WHERE visiteur.login = :unLogin '
-        . 'UNION '
-        . 'SELECT comptable.id AS id, comptable.nom AS nom, '
-        . 'comptable.prenom AS prenom, comptable.email AS email, "comptable" AS role '
-        . 'FROM comptable WHERE comptable.login = :unLogin'
-    );
-    $requetePrepare->bindParam(':unLogin', $login, PDO::PARAM_STR);
-    $requetePrepare->execute();
-    return $requetePrepare->fetch(PDO::FETCH_ASSOC);
-}`,
-      },
+      screenshots: [
+        {
+          src: "assets/screens/gsb-docs.png",
+          caption: "Documentation technique phpDocumentor générée sur le projet GSB (namespaces Modèles / Outils).",
+        },
+      ],
       stack: ["PHP 8", "MVC / POO", "MySQL", "PDO", "Composer PSR-4", "phpDocumentor", "Git"],
       e5Blocks: ["B1", "B2", "B4", "B5"],
       links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
@@ -153,10 +65,8 @@ window.PORTFOLIO_DATA = {
       id: "DEV-02",
       title: "GSBspot — Mini-jeux web multijoueurs en temps réel",
       shortDesc:
-        "Serveur FastAPI + WebSockets gérant des salons privés, plusieurs mini-jeux et la validation des scores côté serveur.",
+        "Serveur FastAPI + WebSockets gérant des salons privés, 16 mini-jeux et la validation des scores côté serveur.",
       category: "WEB",
-      badgeText: "FASTAPI / WS",
-      badgeTone: "cyan",
       status: "FONCTIONNEL",
       date: "2026",
       context: "Projet Web Temps Réel — Client / Serveur",
@@ -169,27 +79,13 @@ window.PORTFOLIO_DATA = {
         "Tests automatisés avec Pytest sur la logique des manches et des scores",
       ],
       challenge:
-        "Éviter qu'un joueur qui recharge sa page ou dont le navigateur met le JS en cache ne désynchronise toute la manche : résolu avec un état PlayerState centralisé côté serveur et des en-têtes Cache-Control stricts.",
-      codeSnippet: {
-        file: "server.py",
-        lang: "Python / FastAPI",
-        code: `@app.middleware("http")
-async def add_no_cache_headers(request: Request, call_next):
-    response = await call_next(request)
-    path = request.url.path
-    if path == "/" or path.startswith("/room/") or path.endswith((".js", ".css", ".html")):
-        response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
-    return response
-
-@dataclass
-class PlayerState:
-    player_id: str
-    name: str
-    color: str
-    ws: WebSocket
-    total_score: int = 0
-    rounds_won: int = 0`,
-      },
+        "Éviter qu'un joueur qui recharge sa page ou dont le navigateur met le JS en cache ne désynchronise toute la manche : résolu avec un état de partie centralisé côté serveur et des en-têtes Cache-Control stricts.",
+      screenshots: [
+        {
+          src: "assets/screens/gsbspot.png",
+          caption: "Écran d'accueil GSBspot : création/accès salon privé par code et sélection des 16 mini-jeux.",
+        },
+      ],
       stack: ["Python", "FastAPI", "WebSockets", "HTML5 / CSS3", "JavaScript", "Pytest", "Render"],
       e5Blocks: ["B3", "B4", "B5"],
       links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
@@ -200,8 +96,6 @@ class PlayerState:
       shortDesc:
         "Lecteur et gestionnaire de bibliothèque hors-ligne en Kotlin, Jetpack Compose, Room et Hilt.",
       category: "MOBILE",
-      badgeText: "ANDROID KOTLIN",
-      badgeTone: "emerald",
       status: "APK SIGNÉ v2.0",
       date: "2026",
       context: "Projet Personnel — Développement Mobile Android",
@@ -214,27 +108,8 @@ class PlayerState:
         "Build Gradle release et signature d'APK pour déploiement sur téléphone",
       ],
       challenge:
-        "Mettre à jour la liste des chapitres d'un titre sans laisser de données orphelines en base ni casser la progression : utilisation de transactions Room (@Transaction) et d'une requête SQL de nettoyage (gc).",
-      codeSnippet: {
-        file: "core/db/dao/ChaptersDao.kt",
-        lang: "Kotlin / Room SQL",
-        code: `@Dao
-abstract class ChaptersDao {
-    @Query("SELECT * FROM chapters WHERE manga_id = :mangaId ORDER BY \`index\` ASC")
-    abstract suspend fun findAll(mangaId: Long): List<ChapterEntity>
-
-    @Query("DELETE FROM chapters WHERE manga_id NOT IN " +
-           "(SELECT manga_id FROM history WHERE deleted_at = 0) " +
-           "AND manga_id NOT IN (SELECT manga_id FROM favourites WHERE deleted_at = 0)")
-    abstract suspend fun gc()
-
-    @Transaction
-    open suspend fun replaceAll(mangaId: Long, entities: Collection<ChapterEntity>) {
-        deleteAll(mangaId)
-        insert(entities)
-    }
-}`,
-      },
+        "Mettre à jour la liste des chapitres d'un titre sans laisser de données orphelines en base ni casser la progression : utilisation de transactions Room et d'une routine SQL de nettoyage.",
+      screenshots: [],
       stack: ["Kotlin", "Jetpack Compose", "Room SQLite", "Hilt", "Coroutines", "Android SDK"],
       e5Blocks: ["B1", "B4", "B5", "B6"],
       links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
@@ -245,8 +120,6 @@ abstract class ChaptersDao {
       shortDesc:
         "Client desktop Windows basse consommation (C# .NET 10 / WebView2) synchronisé avec une extension Chromium Manifest V3.",
       category: "DESKTOP",
-      badgeText: "C# / .NET 10",
-      badgeTone: "amber",
       status: "COMPILÉ .EXE",
       date: "2026",
       context: "Projet Personnel — Logiciel Windows & Extension Chrome",
@@ -259,38 +132,23 @@ abstract class ChaptersDao {
         "Sauvegardes JSON automatiques quotidiennes de la bibliothèque locale",
       ],
       challenge:
-        "Garder la surveillance active sans monopoliser 300 Mo de RAM comme une appli Electron classique : j'ai séparé le contexte tray Windows (TrayApplicationContext) de la fenêtre WebView2, qui n'est instanciée qu'à la demande.",
-      codeSnippet: {
-        file: "AramisPlay/TrayApplicationContext.cs",
-        lang: "C# / .NET 10",
-        code: `_storage = new StorageService();
-_aniList = new AniListService(_storage);
-_animeSama = new AnimeSamaService(_storage);
-_checker = new EpisodeCheckerService(_storage, _animeSama);
-_discovery = new DiscoveryService(_storage, _aniList, _animeSama);
-
-_server = new LocalApiServer(
-    _storage, _aniList, _animeSama, _checker, _discovery,
-    requestQuitApp: () => _uiContext.Post(_ => ExitCompletely(), null),
-    requestShowWindow: () => _uiContext.Post(_ => ShowMainWindow(), null));`,
-      },
+        "Garder la surveillance active sans monopoliser 300 Mo de RAM comme une appli Electron classique : séparation du contexte tray Windows et de la fenêtre WebView2, qui n'est instanciée qu'à la demande.",
+      screenshots: [],
       stack: ["C#", ".NET 10", "WebView2", "JavaScript", "Chrome MV3", "JSON"],
       e5Blocks: ["B1", "B4", "B5", "B6"],
       links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
     },
     {
       id: "DEV-05",
-      title: "Azélia — Assistant IA local multi-clients",
+      title: "IA Locale — Assistant vocal & textuel multi-clients",
       shortDesc:
         "Backend FastAPI avec synthèse vocale fine-tunée en local (LoRA sur GPU), relié à une appli Android et un overlay PC.",
       category: "IA & BACKEND",
-      badgeText: "PYTHON / IA",
-      badgeTone: "emerald",
       status: "EN USAGE LOCAL",
       date: "2026",
       context: "Projet Personnel — Backend Python, Android & IA Locale",
       overview:
-        "Assistant vocal et textuel auto-hébergé sur mon PC (RTX 4060) afin de garder toutes les données en local, accessible aussi bien depuis mon PC que depuis mon téléphone Android en dehors du Wi-Fi.",
+        "Assistant vocal et textuel auto-hébergé sur GPU local afin de garder toutes les données hors cloud, accessible aussi bien depuis mon PC que depuis mon téléphone Android en dehors du Wi-Fi.",
       built: [
         "API FastAPI centralisant l'historique de conversation partagé entre le téléphone et l'overlay PC",
         "Entraînement LoRA d'un modèle de synthèse vocale (Qwen3-TTS 1.7B) exécuté en local sur GPU",
@@ -298,8 +156,8 @@ _server = new LocalApiServer(
         "Connecteurs vers mes autres projets locaux (AramisScanV2 et AramisPlay)",
       ],
       challenge:
-        "Conserver un historique cohérent entre plusieurs appareils sans serveur cloud public et faire tourner le modèle vocal dans les 8 Go de VRAM d'une RTX 4060 : stockage unifié côté FastAPI, optimisation mémoire PyTorch et tunnel privé Tailscale.",
-      codeSnippet: null,
+        "Conserver un historique cohérent entre plusieurs appareils sans serveur cloud public et faire tourner le modèle vocal dans les 8 Go de VRAM d'un GPU grand public : stockage unifié côté FastAPI, optimisation mémoire PyTorch et tunnel privé Tailscale.",
+      screenshots: [],
       stack: ["Python", "FastAPI", "Kotlin", "PyTorch / LoRA", "Tailscale VPN", "REST API"],
       e5Blocks: ["B1", "B4", "B5", "B6"],
       links: [{ label: "Voir mon GitHub", url: "https://github.com/link13alpha140" }],
@@ -310,8 +168,6 @@ _server = new LocalApiServer(
       shortDesc:
         "Site statique en HTML5, CSS3 et JavaScript vanilla déployé par GitHub Actions sur GitHub Pages.",
       category: "BTS / E5",
-      badgeText: "GITHUB PAGES",
-      badgeTone: "cyan",
       status: "EN LIGNE",
       date: "2025 – 2026",
       context: "Épreuve E5 & Identité Numérique — BTS SIO SLAM",
@@ -319,35 +175,22 @@ _server = new LocalApiServer(
         "Refonte complète de mon portfolio BTS SIO en HTML/CSS/JS pur sans framework lourd, afin de maîtriser tout le code source, garantir un chargement rapide et pouvoir l'ouvrir hors-ligne le jour de l'oral.",
       built: [
         "Séparation claire entre structure (index.html), style (style.css), données (data.js) et rendu (app.js)",
-        "Navigation par onglets avec gestion de l'URL (#projets, #competences, #veille…)",
+        "Navigation fluide par hash (#projets, #competences, #veille…) et design éditorial sobre",
         "Matrice E5 interactive reliant chaque bloc de compétences aux fiches projets",
         "Déploiement automatique à chaque push sur main via GitHub Actions",
       ],
       challenge:
-        "Faire un site dynamique (filtres, recherche, modales, onglets) sans dépendre d'un serveur ni de fetch() bloqué par CORS en file:// : chargement des données via un module global js/data.js.",
-      codeSnippet: {
-        file: ".github/workflows/static.yml",
-        lang: "YAML / GitHub Actions",
-        code: `on:
-  push:
-    branches: ["main"]
-
-jobs:
-  deploy:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: "."
-      - uses: actions/deploy-pages@v4`,
-      },
+        "Faire un site dynamique (filtres, recherche, accordéons, navigation) sans dépendre d'un serveur ni de fetch() bloqué par CORS en file:// : chargement des données via un module local js/data.js.",
+      screenshots: [
+        {
+          src: "assets/screens/portfolio.png",
+          caption: "Page d'accueil du portfolio (palette obsidienne & émeraude, 100 % HTML/CSS/JS natif).",
+        },
+      ],
       stack: ["HTML5", "CSS3", "JavaScript ES6", "Git", "GitHub Actions", "GitHub Pages"],
       e5Blocks: ["B3", "B4", "B5", "B6"],
       links: [
-        { label: "Site en ligne", url: "https://link13alpha140.github.io" },
-        { label: "Code source", url: "https://github.com/link13alpha140/link13alpha140.github.io" },
+        { label: "Dépôt GitHub", url: "https://github.com/link13alpha140/amadeovanmarcke.github.io" },
       ],
     },
     {
@@ -356,8 +199,6 @@ jobs:
       shortDesc:
         "Site HTML/CSS réalisé en autonomie lors de mon stage au SSIC (GGMARMEDI, Toulon).",
       category: "STAGE",
-      badgeText: "STAGE SSIC",
-      badgeTone: "amber",
       status: "LIVRÉ",
       date: "2021",
       context: "Stage Conception Web (SSIC) — Gendarmerie Maritime, Toulon",
@@ -370,14 +211,19 @@ jobs:
       ],
       challenge:
         "Organiser des informations hétérogènes issues d'une vingtaine d'unités dans une navigation simple et cohérente : création d'une charte CSS commune et d'un gabarit de fiche réutilisable.",
-      codeSnippet: null,
+      screenshots: [
+        {
+          src: "assets/screens/ggmarmedi.jpg",
+          caption: "Page d'accueil du site de présentation des unités du GGMARMEDI réalisé en stage (2021).",
+        },
+      ],
       stack: ["HTML5", "CSS3", "Recueil de besoins", "Maquettage"],
       e5Blocks: ["B2", "B3", "B4"],
       links: [],
     },
   ],
 
-  /* 6 Blocs officiels E5 — compteur factuel de réalisations (zéro %) */
+  /* 6 Blocs officiels E5 */
   e5Competencies: [
     {
       code: "B1",
@@ -466,7 +312,7 @@ jobs:
     },
   ],
 
-  /* Groupes de compétences techniques */
+  /* Groupes techniques */
   skillGroups: [
     {
       title: "Langages & Frameworks",
@@ -529,7 +375,6 @@ jobs:
       location: "Malakoff (92)",
       period: "Mai 2026 – Juin 2026",
       type: "STAGE BTS SIO 1",
-      tone: "emerald",
       highlights: [
         "Stage de 1re année de BTS SIO au sein de la Direction des Systèmes d'Information.",
         "Participation aux projets d'innovation numérique, recueil des besoins utilisateurs et suivi de solutions applicatives.",
@@ -543,7 +388,6 @@ jobs:
       location: "Paris-Balard (75)",
       period: "Nov. 2023 – Juil. 2025",
       type: "EXPÉRIENCE PRO",
-      tone: "cyan",
       highlights: [
         "Membre du Peloton d'Intervention et de Sûreté de la Gendarmerie de l'Air et de l'Espace (formation initiale à Fontainebleau).",
         "Protection du site ministériel de Paris-Balard et des autorités (Chef d'état-major des armées).",
@@ -557,7 +401,6 @@ jobs:
       location: "La Valette-du-Var (83)",
       period: "Déc. 2022 – Fév. 2023",
       type: "STAGE BAC PRO",
-      tone: "amber",
       highlights: [
         "Assistance technique et support utilisateurs auprès d'entreprises clientes.",
         "Diagnostic matériel/logiciel et préparation de postes Windows.",
@@ -570,7 +413,6 @@ jobs:
       location: "La Garde (83)",
       period: "Mars 2022 – Juil. 2022",
       type: "STAGE BAC PRO",
-      tone: "amber",
       highlights: [
         "Accueil client, diagnostic de pannes et devis d'intervention.",
         "Maintenance matérielle et logicielle sur ordinateurs, smartphones et équipements électroniques.",
@@ -583,7 +425,6 @@ jobs:
       location: "Toulon (83)",
       period: "Mai 2021 – Juil. 2021",
       type: "STAGE BAC PRO",
-      tone: "amber",
       highlights: [
         "Recueil des besoins auprès des commandants d'unités.",
         "Conception et réalisation d'un site web en HTML/CSS présentant les unités du groupement.",
@@ -617,7 +458,7 @@ jobs:
     problematic:
       "Comment faire tourner des modèles d'IA (LLM, synthèse vocale) sur du matériel local ou en intranet afin de garder la maîtrise des données (RGPD) et limiter la dépendance aux API cloud ?",
     whyThisTopic:
-      "J'ai choisi ce sujet parce que je l'applique directement dans mon projet Azélia sur GPU local, et parce que la confidentialité des données est un vrai sujet en DSI.",
+      "J'ai choisi ce sujet parce que je l'applique directement dans mon projet d'IA Locale sur GPU, et parce que la confidentialité des données est un vrai sujet en DSI.",
     methodology: [
       {
         tool: "Flux RSS (Feedly / Daily.dev)",
@@ -641,20 +482,18 @@ jobs:
         id: "VLL-006",
         date: "2026-11",
         tag: "IA LOCALE / TTS",
-        tone: "emerald",
         title: "Synthèse vocale neurale compacte et fine-tuning LoRA sur GPU 8 Go",
         source: "Hugging Face / Qwen",
         url: "https://huggingface.co/blog",
         summary:
-          "Des modèles TTS autour de 1.7B paramètres tournent désormais localement sur une carte grand public (type RTX 4060) avec adaptation de voix via LoRA, sans rien envoyer sur un serveur externe.",
+          "Des modèles TTS autour de 1.7B paramètres tournent désormais localement sur une carte grand public (8 Go VRAM) avec adaptation de voix via LoRA, sans rien envoyer sur un serveur externe.",
         impact:
-          "Testé et mis en place dans Azélia : coût API nul et aucune donnée audio envoyée dans le cloud.",
+          "Testé et mis en place dans mon projet d'IA Locale : coût API nul et aucune donnée audio envoyée dans le cloud.",
       },
       {
         id: "VLL-005",
         date: "2026-10",
         tag: "QUANTIFICATION",
-        tone: "cyan",
         title: "Quantification 4-bit (GGUF) : réduire la mémoire nécessaire pour héberger un LLM",
         source: "llama.cpp (GitHub)",
         url: "https://github.com/ggml-org/llama.cpp",
@@ -667,7 +506,6 @@ jobs:
         id: "VLL-004",
         date: "2026-09",
         tag: "SÉCURITÉ",
-        tone: "red",
         title: "OWASP Top 10 pour les applis LLM : prompt injection et fuite de données",
         source: "OWASP Foundation",
         url: "https://genai.owasp.org/",
@@ -680,7 +518,6 @@ jobs:
         id: "VLL-003",
         date: "2026-06",
         tag: "RGPD",
-        tone: "amber",
         title: "Recommandations de la CNIL sur l'usage des IA génératives en entreprise",
         source: "CNIL",
         url: "https://www.cnil.fr/fr/intelligence-artificielle",
@@ -693,27 +530,25 @@ jobs:
         id: "VLL-002",
         date: "2026-04",
         tag: "ANDROID",
-        tone: "cyan",
         title: "Jetpack Compose + Room : architecture moderne pour clients mobiles hors-ligne",
         source: "Android Developers",
         url: "https://android-developers.googleblog.com/",
         summary:
           "Combiner Compose, Room (SQLite) et Flow permet de construire des applis réactives qui restent utilisables sans connexion avant de se synchroniser.",
         impact:
-          "Architecture retenue sur AramisScanV2 et sur le client mobile d'Azélia.",
+          "Architecture retenue sur AramisScanV2 et sur le client mobile de mon IA Locale.",
       },
       {
         id: "VLL-001",
         date: "2026-02",
         tag: "BACKEND",
-        tone: "emerald",
         title: "FastAPI et WebSockets asynchrones pour des applis temps réel",
         source: "FastAPI Docs",
         url: "https://fastapi.tiangolo.com/",
         summary:
           "Le typage Pydantic, la documentation Swagger générée automatiquement et l'asynchrone natif rendent FastAPI très pratique pour servir à la fois du temps réel et des scripts Python IA.",
         impact:
-          "Utilisé comme serveur sur GSBspot (multijoueur WebSockets) et sur le backend d'Azélia.",
+          "Utilisé comme serveur sur GSBspot (multijoueur WebSockets) et sur le backend de mon IA Locale.",
       },
     ],
   },

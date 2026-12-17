@@ -35,4 +35,4 @@ Portfolio professionnel de **Amadéo Vanmarcke** (BTS SIO option SLAM — Lycée
 ## Objectifs BTS SIO (Épreuves E5 & E6)
 
 - **Épreuve E5** : présentation du parcours, CV, stages, bonnes pratiques (normes, Git, tests, documentation), matrice des 6 blocs de compétences reliés aux projets et veille technologique (*IA locale & sécurité applicative*).
-- **Épreuve E6** : fiches détaillées des Ateliers Professionnels (GSB AppliFrais, Portfolio) et réalisations techniques (Azélia, GSBspot, AramisScanV2, AramisPlay).
+- **Épreuve E6** : fiches détaillées des Ateliers Professionnels (GSB AppliFrais, Portfolio) et réalisations techniques (GSBspot, AramisScanV2, AramisPlay, IA Locale).

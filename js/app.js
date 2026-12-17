@@ -17,7 +17,23 @@
 
   const viewRoot = document.getElementById("view-root");
   const toastEl = document.getElementById("toast");
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxCaption = document.getElementById("lightbox-caption");
   let toastTimer = null;
+
+  function openLightbox(src, caption) {
+    lightboxImg.src = src;
+    lightboxImg.alt = caption || "Capture d'écran du projet";
+    lightboxCaption.textContent = caption || "";
+    lightbox.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove("open");
+    document.body.style.overflow = "";
+  }
 
   function esc(str) {
     return String(str)
@@ -147,18 +163,25 @@
         : filtered
             .map((p) => {
               const isOpen = openProjectId === p.id;
-              const codeHtml = p.codeSnippet
-                ? `<div>
-                     <div class="detail-label">Extrait de code</div>
-                     <div class="code-block">
-                       <div class="code-block-head">
-                         <span>${esc(p.codeSnippet.file)}</span>
-                         <span class="lang">${esc(p.codeSnippet.lang)}</span>
+              const screensHtml =
+                p.screenshots && p.screenshots.length
+                  ? `<div>
+                       <div class="detail-label">Aperçu</div>
+                       <div class="screen-grid">
+                         ${p.screenshots
+                           .map(
+                             (sc) => `
+                           <figure class="screen-figure">
+                             <button class="screen-thumb-btn" data-zoom-src="${esc(sc.src)}" data-zoom-caption="${esc(sc.caption || p.title)}" title="Cliquer pour agrandir">
+                               <img src="${esc(sc.src)}" alt="${esc(sc.caption || p.title)}" loading="lazy">
+                             </button>
+                             ${sc.caption ? `<figcaption class="screen-caption">${esc(sc.caption)}</figcaption>` : ""}
+                           </figure>`
+                           )
+                           .join("")}
                        </div>
-                       <pre><code>${esc(p.codeSnippet.code)}</code></pre>
-                     </div>
-                   </div>`
-                : "";
+                     </div>`
+                  : "";
 
               const linksHtml =
                 p.links && p.links.length
@@ -206,7 +229,7 @@
                 <div class="detail-label">Difficulté rencontrée &amp; solution</div>
                 <div class="challenge-note">${esc(p.challenge)}</div>
               </div>
-              ${codeHtml}
+              ${screensHtml}
               <div class="detail-footer-row">
                 <div class="e5-inline-list">
                   <span style="color:var(--text-muted);">Blocs E5 :</span>
@@ -225,7 +248,7 @@
           <h1 class="page-title">Mes projets</h1>
           <p class="page-intro">
             Ateliers Professionnels BTS SIO (E5/E6), réalisations de stage et projets personnels.
-            Cliquez sur une ligne pour consulter l'architecture, une difficulté résolue et un extrait de code.
+            Cliquez sur une ligne pour consulter le contexte, les aperçus visuels et les blocs E5 couverts.
           </p>
         </header>
 
@@ -682,6 +705,12 @@
       });
     }
 
+    viewRoot.querySelectorAll("[data-zoom-src]").forEach((el) => {
+      el.addEventListener("click", () => {
+        openLightbox(el.dataset.zoomSrc, el.dataset.zoomCaption);
+      });
+    });
+
     const copyBtn = document.getElementById("copy-email-btn");
     if (copyBtn) {
       copyBtn.addEventListener("click", () => {
@@ -713,6 +742,14 @@
         e.preventDefault();
         navigate(el.dataset.route);
       });
+    });
+
+    document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
     });
 
     window.addEventListener("hashchange", () => {
