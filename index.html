@@ -3,183 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio BTS SIO option SLAM d'Amadéo Vanmarcke — Développeur Web, Mobile Android et Logiciel (Lycée Bonaparte, Toulon).">
+  <meta name="description" content="Portfolio d'Amadéo Vanmarcke — Étudiant en BTS SIO option SLAM (Lycée Bonaparte, Toulon). Développement Web, Mobile Android et Logiciel.">
   <meta name="author" content="Amadéo Vanmarcke">
-  <title>Amadéo Vanmarcke — Portfolio BTS SIO SLAM</title>
+  <title>Amadéo Vanmarcke — Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- TOP HEADER -->
-  <header class="mdt-header">
-    <div class="mdt-header-inner">
-      <div class="brand-cluster">
-        <a href="#dashboard" class="brand-link" data-tab-link="dashboard" aria-label="Retour au tableau de bord">
-          <div class="brand-emblem" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="4 17 10 11 4 5"></polyline>
-              <line x1="12" y1="19" x2="20" y2="19"></line>
-            </svg>
-          </div>
-          <div class="brand-text">
-            <div class="brand-title">
-              AMADÉO VANMARCKE<span class="slash">/</span><span class="tag">BTS SIO SLAM</span>
-            </div>
-            <div class="brand-sub">LYCÉE BONAPARTE TOULON · DÉVELOPPEMENT WEB, MOBILE &amp; LOGICIEL</div>
-          </div>
-        </a>
+  <!-- NAVIGATION SOBRE (1 LIGNE) -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="#accueil" class="brand" data-route="accueil" aria-label="Retour à l'accueil">
+        <span class="brand-mark">&gt;_</span>
+        <span class="brand-name">amadeo<span class="accent">.</span></span>
+      </a>
 
-        <!-- Dev terminal prompt + mini git commit grid -->
-        <div class="dev-telemetry" aria-hidden="true">
-          <div class="term-prompt">
-            <span class="prompt-user">amadeo@slam</span>:<span class="prompt-path">~/portfolio</span>
-            <span class="prompt-branch">(main)</span><span class="prompt-cursor">_</span>
-          </div>
-          <div class="commit-strip" title="Activité Git">
-            <span class="c-cell l1"></span><span class="c-cell l2"></span><span class="c-cell l0"></span><span class="c-cell l3"></span><span class="c-cell l2"></span><span class="c-cell l4"></span><span class="c-cell l3"></span>
-            <span class="c-cell l2"></span><span class="c-cell l1"></span><span class="c-cell l3"></span><span class="c-cell l4"></span><span class="c-cell l2"></span><span class="c-cell l3"></span><span class="c-cell l4"></span>
-          </div>
-        </div>
-      </div>
-
-      <div class="header-actions">
-        <span class="status-pill">
-          <span class="status-dot"></span>
-          STAGE · JANV. 2027
-        </span>
-        <a class="btn-outline" href="assets/CV_Amadeo_VANMARCKE.pdf" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-            <polyline points="14 2 14 8 20 8"></polyline>
-            <line x1="12" y1="18" x2="12" y2="12"></line>
-            <polyline points="9 15 12 18 15 15"></polyline>
-          </svg>
-          CV (PDF)
-        </a>
-        <a class="btn-icon" href="https://github.com/link13alpha140" target="_blank" rel="noopener" title="Profil GitHub (link13alpha140)" aria-label="Profil GitHub">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
-          </svg>
-        </a>
-      </div>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="#projets" class="nav-link" data-route="projets">Projets</a>
+        <a href="#competences" class="nav-link" data-route="competences">Compétences</a>
+        <a href="#parcours" class="nav-link" data-route="parcours">Parcours</a>
+        <a href="#veille" class="nav-link" data-route="veille">Veille</a>
+        <a href="#contact" class="nav-link" data-route="contact">Contact</a>
+      </nav>
     </div>
   </header>
 
-  <!-- NAVIGATION TABS -->
-  <nav class="mdt-nav" aria-label="Navigation principale">
-    <div class="mdt-nav-inner">
-      <div class="nav-tabs" role="tablist">
-        <button class="nav-tab active" role="tab" aria-selected="true" data-tab="dashboard">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="3" width="7" height="7"></rect>
-            <rect x="14" y="3" width="7" height="7"></rect>
-            <rect x="14" y="14" width="7" height="7"></rect>
-            <rect x="3" y="14" width="7" height="7"></rect>
-          </svg>
-          Vue d'ensemble
-        </button>
+  <!-- CONTENU PRINCIPAL -->
+  <main class="site-main" id="view-root" aria-live="polite"></main>
 
-        <button class="nav-tab" role="tab" aria-selected="false" data-tab="projets">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="16 18 22 12 16 6"></polyline>
-            <polyline points="8 6 2 12 8 18"></polyline>
-          </svg>
-          Projets &amp; AP
-        </button>
-
-        <button class="nav-tab" role="tab" aria-selected="false" data-tab="competences">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M9 11l3 3L22 4"></path>
-            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
-          </svg>
-          Compétences E5 / E6
-        </button>
-
-        <button class="nav-tab" role="tab" aria-selected="false" data-tab="parcours">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="7" width="20" height="14" rx="2"></rect>
-            <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
-          </svg>
-          Parcours &amp; Stages
-        </button>
-
-        <button class="nav-tab" role="tab" aria-selected="false" data-tab="veille">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 11a9 9 0 0 1 9 9"></path>
-            <path d="M4 4a16 16 0 0 1 16 16"></path>
-            <circle cx="5" cy="19" r="1"></circle>
-          </svg>
-          Veille Techno
-        </button>
-
-        <button class="nav-tab" role="tab" aria-selected="false" data-tab="contact">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-            <circle cx="12" cy="7" r="4"></circle>
-          </svg>
-          CV &amp; Contact
-        </button>
-      </div>
-
-      <div class="nav-repo-meta">
-        <span class="git-branch-tag">git:main</span>
-      </div>
-    </div>
-  </nav>
-
-  <!-- MAIN CONTENT -->
-  <main class="mdt-main">
-    <!-- Identity Strip -->
-    <div class="role-strip">
-      <div class="role-strip-left">
-        <span class="role-label">PROFIL</span>
-        <span class="pill pill-cyan" id="role-pill">BTS SIO 2 SLAM</span>
-        <span class="role-desc" id="role-summary"></span>
-      </div>
-      <div class="role-strip-right" id="role-right-meta"></div>
-    </div>
-
-    <!-- Dynamic Tab Outlet -->
-    <div id="view-root" class="view-fade" aria-live="polite"></div>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="mdt-footer">
-    <div class="mdt-footer-inner">
-      <span>© 2026 Amadéo Vanmarcke — BTS SIO SLAM · Lycée Bonaparte, Toulon</span>
-      <span>HTML5 / CSS3 / JS · GitHub Pages</span>
+  <!-- PIED DE PAGE MINIMAL -->
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>Amadéo Vanmarcke · BTS SIO SLAM</span>
+      <span>Toulon &amp; Paris · <a href="https://github.com/link13alpha140" target="_blank" rel="noopener">github.com/link13alpha140</a></span>
     </div>
   </footer>
 
-  <!-- PROJECT DOSSIER MODAL -->
-  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-dialog">
-      <div class="modal-header">
-        <div>
-          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
-            <span class="feed-id" id="modal-id"></span>
-            <span class="pill pill-cyan" id="modal-category"></span>
-            <span class="pill pill-emerald" id="modal-status"></span>
-            <span class="feed-date" id="modal-date"></span>
-          </div>
-          <h2 id="modal-title" style="font-size:16.5px;font-weight:700;color:#f3fbf8;"></h2>
-          <div id="modal-context" style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-top:3px;"></div>
-        </div>
-        <button class="btn-icon" id="modal-close" title="Fermer (Échap)" aria-label="Fermer la fiche">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body" id="modal-body"></div>
-    </div>
-  </div>
-
-  <!-- TOAST -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="js/data.js"></script>
